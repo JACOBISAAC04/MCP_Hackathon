@@ -1,0 +1,4622 @@
+[
+  {
+    "_id": "INC-000001",
+    "machineId": "lathe-3",
+    "machineType": "CNC Machining Center",
+    "date": "2026-01-20T14:58:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Tightened electrical connections.",
+    "downtimeMinutes": 57,
+    "costInr": 6000,
+    "partsUsed": [
+      "Power Cable"
+    ]
+  },
+  {
+    "_id": "INC-000002",
+    "machineId": "lathe-6",
+    "machineType": "Vertical Milling Machine",
+    "date": "2025-07-05T01:06:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Replaced faulty contactor.",
+    "downtimeMinutes": 55,
+    "costInr": 15000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000003",
+    "machineId": "lathe-1",
+    "machineType": "Turning Center",
+    "date": "2025-02-20T16:43:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Excessive tool wear detected during routine inspection. Cutting edge had degraded beyond specification leading to increased vibration and rough finish.",
+    "resolution": "Replaced worn cutting insert.",
+    "downtimeMinutes": 51,
+    "costInr": 18000,
+    "partsUsed": [
+      "Tool Insert TNMG160404"
+    ]
+  },
+  {
+    "_id": "INC-000004",
+    "machineId": "lathe-4",
+    "machineType": "CNC Lathe",
+    "date": "2024-12-26T07:39:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Machine operated under excessive mechanical load for an extended period. Bearing temperatures increased rapidly until overload protection activated.",
+    "resolution": "Adjusted feed rate and spindle alignment.",
+    "downtimeMinutes": 43,
+    "costInr": 6000,
+    "partsUsed": [
+      "Drive Belt"
+    ]
+  },
+  {
+    "_id": "INC-000005",
+    "machineId": "lathe-2",
+    "machineType": "Industrial Drill Press",
+    "date": "2025-03-24T06:36:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Machine operated under excessive mechanical load for an extended period. Bearing temperatures increased rapidly until overload protection activated.",
+    "resolution": "Installed new bearing assembly.",
+    "downtimeMinutes": 16,
+    "costInr": 18000,
+    "partsUsed": [
+      "Bearing Assembly"
+    ]
+  },
+  {
+    "_id": "INC-000006",
+    "machineId": "lathe-5",
+    "machineType": "CNC Machining Center",
+    "date": "2025-03-31T15:42:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Tightened electrical connections.",
+    "downtimeMinutes": 36,
+    "costInr": 10000,
+    "partsUsed": [
+      "Power Supply Unit"
+    ]
+  },
+  {
+    "_id": "INC-000007",
+    "machineId": "lathe-3",
+    "machineType": "Vertical Milling Machine",
+    "date": "2026-03-22T01:58:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 21,
+    "costInr": 12000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000008",
+    "machineId": "lathe-3",
+    "machineType": "Industrial Drill Press",
+    "date": "2024-03-06T04:24:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Replaced faulty contactor.",
+    "downtimeMinutes": 15,
+    "costInr": 15000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000009",
+    "machineId": "lathe-4",
+    "machineType": "CNC Lathe",
+    "date": "2024-10-02T05:39:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Continuous overload produced excessive vibration and bearing stress.",
+    "resolution": "Adjusted feed rate and spindle alignment.",
+    "downtimeMinutes": 52,
+    "costInr": 6000,
+    "partsUsed": [
+      "Bearing Assembly"
+    ]
+  },
+  {
+    "_id": "INC-000010",
+    "machineId": "lathe-4",
+    "machineType": "5-Axis CNC",
+    "date": "2024-04-17T08:37:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Machine operated under excessive mechanical load for an extended period. Bearing temperatures increased rapidly until overload protection activated.",
+    "resolution": "Installed new bearing assembly.",
+    "downtimeMinutes": 56,
+    "costInr": 12000,
+    "partsUsed": [
+      "Bearing Assembly"
+    ]
+  },
+  {
+    "_id": "INC-000011",
+    "machineId": "lathe-6",
+    "machineType": "CNC Lathe",
+    "date": "2024-07-03T05:23:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Continuous overload produced excessive vibration and bearing stress.",
+    "resolution": "Adjusted feed rate and spindle alignment.",
+    "downtimeMinutes": 51,
+    "costInr": 15000,
+    "partsUsed": [
+      "Drive Belt"
+    ]
+  },
+  {
+    "_id": "INC-000012",
+    "machineId": "lathe-5",
+    "machineType": "CNC Machining Center",
+    "date": "2025-10-22T20:33:00",
+    "failureMode": "Power Failure",
+    "logText": "Power interruptions occurred intermittently during production. Main supply wiring required replacement.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 37,
+    "costInr": 15000,
+    "partsUsed": [
+      "Power Supply Unit"
+    ]
+  },
+  {
+    "_id": "INC-000013",
+    "machineId": "lathe-5",
+    "machineType": "5-Axis CNC",
+    "date": "2025-06-20T08:41:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Machine operated under excessive mechanical load for an extended period. Bearing temperatures increased rapidly until overload protection activated.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 37,
+    "costInr": 12000,
+    "partsUsed": [
+      "Bearing Assembly"
+    ]
+  },
+  {
+    "_id": "INC-000014",
+    "machineId": "lathe-6",
+    "machineType": "CNC Lathe",
+    "date": "2024-05-26T08:30:00",
+    "failureMode": "Power Failure",
+    "logText": "Power interruptions occurred intermittently during production. Main supply wiring required replacement.",
+    "resolution": "Replaced faulty contactor.",
+    "downtimeMinutes": 43,
+    "costInr": 6000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000015",
+    "machineId": "lathe-4",
+    "machineType": "Vertical Milling Machine",
+    "date": "2024-09-25T02:52:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Replaced faulty contactor.",
+    "downtimeMinutes": 46,
+    "costInr": 6000,
+    "partsUsed": [
+      "Power Cable"
+    ]
+  },
+  {
+    "_id": "INC-000016",
+    "machineId": "lathe-5",
+    "machineType": "CNC Machining Center",
+    "date": "2024-09-25T23:53:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 48,
+    "costInr": 18000,
+    "partsUsed": [
+      "Power Cable"
+    ]
+  },
+  {
+    "_id": "INC-000017",
+    "machineId": "lathe-5",
+    "machineType": "5-Axis CNC",
+    "date": "2024-06-04T12:42:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Feed rate exceeded recommended operating limits causing abnormal spindle loading.",
+    "resolution": "Adjusted feed rate and spindle alignment.",
+    "downtimeMinutes": 16,
+    "costInr": 18000,
+    "partsUsed": [
+      "Bearing Assembly"
+    ]
+  },
+  {
+    "_id": "INC-000018",
+    "machineId": "lathe-6",
+    "machineType": "Turning Center",
+    "date": "2026-01-28T11:14:00",
+    "failureMode": "Power Failure",
+    "logText": "Power interruptions occurred intermittently during production. Main supply wiring required replacement.",
+    "resolution": "Tightened electrical connections.",
+    "downtimeMinutes": 32,
+    "costInr": 10000,
+    "partsUsed": [
+      "Power Supply Unit"
+    ]
+  },
+  {
+    "_id": "INC-000019",
+    "machineId": "lathe-4",
+    "machineType": "Vertical Milling Machine",
+    "date": "2026-02-28T16:45:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Feed rate exceeded recommended operating limits causing abnormal spindle loading.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 43,
+    "costInr": 18000,
+    "partsUsed": [
+      "Drive Belt"
+    ]
+  },
+  {
+    "_id": "INC-000020",
+    "machineId": "lathe-2",
+    "machineType": "5-Axis CNC",
+    "date": "2025-09-11T05:16:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 38,
+    "costInr": 15000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000021",
+    "machineId": "lathe-4",
+    "machineType": "Industrial Drill Press",
+    "date": "2024-07-04T21:05:00",
+    "failureMode": "Power Failure",
+    "logText": "Power interruptions occurred intermittently during production. Main supply wiring required replacement.",
+    "resolution": "Replaced faulty contactor.",
+    "downtimeMinutes": 51,
+    "costInr": 8000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000022",
+    "machineId": "lathe-6",
+    "machineType": "Industrial Drill Press",
+    "date": "2024-12-17T10:28:00",
+    "failureMode": "Power Failure",
+    "logText": "Power interruptions occurred intermittently during production. Main supply wiring required replacement.",
+    "resolution": "Replaced faulty contactor.",
+    "downtimeMinutes": 23,
+    "costInr": 6000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000023",
+    "machineId": "lathe-6",
+    "machineType": "CNC Machining Center",
+    "date": "2024-11-22T13:46:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Feed rate exceeded recommended operating limits causing abnormal spindle loading.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 34,
+    "costInr": 6000,
+    "partsUsed": [
+      "Drive Belt"
+    ]
+  },
+  {
+    "_id": "INC-000024",
+    "machineId": "lathe-5",
+    "machineType": "CNC Machining Center",
+    "date": "2025-04-03T09:26:00",
+    "failureMode": "Power Failure",
+    "logText": "Unexpected voltage fluctuations caused repeated machine shutdowns. Electrical inspection revealed unstable power delivery to the spindle drive.",
+    "resolution": "Tightened electrical connections.",
+    "downtimeMinutes": 46,
+    "costInr": 10000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000025",
+    "machineId": "lathe-1",
+    "machineType": "Turning Center",
+    "date": "2025-02-14T22:14:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Feed rate exceeded recommended operating limits causing abnormal spindle loading.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 41,
+    "costInr": 10000,
+    "partsUsed": [
+      "Bearing Assembly"
+    ]
+  },
+  {
+    "_id": "INC-000026",
+    "machineId": "lathe-3",
+    "machineType": "Vertical Milling Machine",
+    "date": "2025-11-03T01:54:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Excessive tool wear detected during routine inspection. Cutting edge had degraded beyond specification leading to increased vibration and rough finish.",
+    "resolution": "Installed new carbide tool.",
+    "downtimeMinutes": 42,
+    "costInr": 12000,
+    "partsUsed": [
+      "Tool Insert TNMG160404"
+    ]
+  },
+  {
+    "_id": "INC-000027",
+    "machineId": "lathe-1",
+    "machineType": "Industrial Drill Press",
+    "date": "2024-07-17T06:26:00",
+    "failureMode": "Power Failure",
+    "logText": "Unexpected voltage fluctuations caused repeated machine shutdowns. Electrical inspection revealed unstable power delivery to the spindle drive.",
+    "resolution": "Replaced faulty contactor.",
+    "downtimeMinutes": 56,
+    "costInr": 10000,
+    "partsUsed": [
+      "Power Supply Unit"
+    ]
+  },
+  {
+    "_id": "INC-000028",
+    "machineId": "lathe-4",
+    "machineType": "Vertical Milling Machine",
+    "date": "2024-01-17T05:16:00",
+    "failureMode": "Power Failure",
+    "logText": "Unexpected voltage fluctuations caused repeated machine shutdowns. Electrical inspection revealed unstable power delivery to the spindle drive.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 46,
+    "costInr": 10000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000029",
+    "machineId": "lathe-3",
+    "machineType": "CNC Machining Center",
+    "date": "2025-02-22T05:57:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Tightened electrical connections.",
+    "downtimeMinutes": 27,
+    "costInr": 12000,
+    "partsUsed": [
+      "Power Supply Unit"
+    ]
+  },
+  {
+    "_id": "INC-000030",
+    "machineId": "lathe-5",
+    "machineType": "5-Axis CNC",
+    "date": "2025-08-06T12:11:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 48,
+    "costInr": 10000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000031",
+    "machineId": "lathe-4",
+    "machineType": "Turning Center",
+    "date": "2025-04-02T04:58:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Continuous overload produced excessive vibration and bearing stress.",
+    "resolution": "Installed new bearing assembly.",
+    "downtimeMinutes": 22,
+    "costInr": 6000,
+    "partsUsed": [
+      "Bearing Assembly"
+    ]
+  },
+  {
+    "_id": "INC-000032",
+    "machineId": "lathe-4",
+    "machineType": "Turning Center",
+    "date": "2026-03-25T21:07:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Continuous overload produced excessive vibration and bearing stress.",
+    "resolution": "Installed new bearing assembly.",
+    "downtimeMinutes": 57,
+    "costInr": 18000,
+    "partsUsed": [
+      "Drive Belt"
+    ]
+  },
+  {
+    "_id": "INC-000033",
+    "machineId": "lathe-4",
+    "machineType": "5-Axis CNC",
+    "date": "2025-10-11T09:50:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Continuous overload produced excessive vibration and bearing stress.",
+    "resolution": "Adjusted feed rate and spindle alignment.",
+    "downtimeMinutes": 19,
+    "costInr": 6000,
+    "partsUsed": [
+      "Spindle Bearing"
+    ]
+  },
+  {
+    "_id": "INC-000034",
+    "machineId": "lathe-2",
+    "machineType": "Industrial Drill Press",
+    "date": "2025-04-02T16:34:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 15,
+    "costInr": 6000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000035",
+    "machineId": "lathe-3",
+    "machineType": "CNC Lathe",
+    "date": "2024-11-17T09:59:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Tightened electrical connections.",
+    "downtimeMinutes": 48,
+    "costInr": 18000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000036",
+    "machineId": "lathe-4",
+    "machineType": "Vertical Milling Machine",
+    "date": "2025-10-31T00:51:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Feed rate exceeded recommended operating limits causing abnormal spindle loading.",
+    "resolution": "Installed new bearing assembly.",
+    "downtimeMinutes": 25,
+    "costInr": 18000,
+    "partsUsed": [
+      "Bearing Assembly"
+    ]
+  },
+  {
+    "_id": "INC-000037",
+    "machineId": "lathe-1",
+    "machineType": "CNC Lathe",
+    "date": "2025-04-12T16:40:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Feed rate exceeded recommended operating limits causing abnormal spindle loading.",
+    "resolution": "Adjusted feed rate and spindle alignment.",
+    "downtimeMinutes": 21,
+    "costInr": 12000,
+    "partsUsed": [
+      "Spindle Bearing"
+    ]
+  },
+  {
+    "_id": "INC-000038",
+    "machineId": "lathe-6",
+    "machineType": "Turning Center",
+    "date": "2024-08-22T18:03:00",
+    "failureMode": "Power Failure",
+    "logText": "Unexpected voltage fluctuations caused repeated machine shutdowns. Electrical inspection revealed unstable power delivery to the spindle drive.",
+    "resolution": "Replaced faulty contactor.",
+    "downtimeMinutes": 28,
+    "costInr": 6000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000039",
+    "machineId": "lathe-2",
+    "machineType": "CNC Lathe",
+    "date": "2024-08-07T13:20:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Machine operated under excessive mechanical load for an extended period. Bearing temperatures increased rapidly until overload protection activated.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 27,
+    "costInr": 8000,
+    "partsUsed": [
+      "Drive Belt"
+    ]
+  },
+  {
+    "_id": "INC-000040",
+    "machineId": "lathe-4",
+    "machineType": "5-Axis CNC",
+    "date": "2024-11-17T21:39:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 44,
+    "costInr": 12000,
+    "partsUsed": [
+      "Power Cable"
+    ]
+  },
+  {
+    "_id": "INC-000041",
+    "machineId": "lathe-4",
+    "machineType": "CNC Machining Center",
+    "date": "2025-08-29T08:52:00",
+    "failureMode": "Power Failure",
+    "logText": "Unexpected voltage fluctuations caused repeated machine shutdowns. Electrical inspection revealed unstable power delivery to the spindle drive.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 16,
+    "costInr": 12000,
+    "partsUsed": [
+      "Power Supply Unit"
+    ]
+  },
+  {
+    "_id": "INC-000042",
+    "machineId": "lathe-5",
+    "machineType": "Vertical Milling Machine",
+    "date": "2025-01-16T09:37:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Excessive tool wear detected during routine inspection. Cutting edge had degraded beyond specification leading to increased vibration and rough finish.",
+    "resolution": "Replaced worn cutting insert.",
+    "downtimeMinutes": 21,
+    "costInr": 18000,
+    "partsUsed": [
+      "Carbide Tool Bit"
+    ]
+  },
+  {
+    "_id": "INC-000043",
+    "machineId": "lathe-3",
+    "machineType": "CNC Lathe",
+    "date": "2026-01-27T01:56:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Continuous overload produced excessive vibration and bearing stress.",
+    "resolution": "Installed new bearing assembly.",
+    "downtimeMinutes": 48,
+    "costInr": 18000,
+    "partsUsed": [
+      "Bearing Assembly"
+    ]
+  },
+  {
+    "_id": "INC-000044",
+    "machineId": "lathe-3",
+    "machineType": "5-Axis CNC",
+    "date": "2024-12-06T16:03:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Machine operated under excessive mechanical load for an extended period. Bearing temperatures increased rapidly until overload protection activated.",
+    "resolution": "Installed new bearing assembly.",
+    "downtimeMinutes": 51,
+    "costInr": 15000,
+    "partsUsed": [
+      "Spindle Bearing"
+    ]
+  },
+  {
+    "_id": "INC-000045",
+    "machineId": "lathe-4",
+    "machineType": "Turning Center",
+    "date": "2025-02-21T05:48:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Tool life exceeded recommended threshold. Cutting forces increased significantly until tool replacement was performed.",
+    "resolution": "Installed new carbide tool.",
+    "downtimeMinutes": 57,
+    "costInr": 12000,
+    "partsUsed": [
+      "Carbide Tool Bit"
+    ]
+  },
+  {
+    "_id": "INC-000046",
+    "machineId": "lathe-5",
+    "machineType": "CNC Lathe",
+    "date": "2025-03-14T09:21:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Operator reported poor surface finish during production. Inspection showed tool wear had exceeded acceptable limits causing chatter and dimensional inaccuracies. Tool replacement restored machining quality.",
+    "resolution": "Changed tool holder and insert.",
+    "downtimeMinutes": 18,
+    "costInr": 10000,
+    "partsUsed": [
+      "Cutting Insert CNMG120408"
+    ]
+  },
+  {
+    "_id": "INC-000047",
+    "machineId": "lathe-4",
+    "machineType": "5-Axis CNC",
+    "date": "2024-06-11T06:27:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 41,
+    "costInr": 12000,
+    "partsUsed": [
+      "Power Supply Unit"
+    ]
+  },
+  {
+    "_id": "INC-000048",
+    "machineId": "lathe-1",
+    "machineType": "CNC Machining Center",
+    "date": "2024-08-18T10:03:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Replaced faulty contactor.",
+    "downtimeMinutes": 19,
+    "costInr": 10000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000049",
+    "machineId": "lathe-4",
+    "machineType": "CNC Lathe",
+    "date": "2025-04-11T21:53:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Replaced faulty contactor.",
+    "downtimeMinutes": 17,
+    "costInr": 12000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000050",
+    "machineId": "lathe-2",
+    "machineType": "Industrial Drill Press",
+    "date": "2025-04-14T16:19:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Continuous overload produced excessive vibration and bearing stress.",
+    "resolution": "Adjusted feed rate and spindle alignment.",
+    "downtimeMinutes": 43,
+    "costInr": 12000,
+    "partsUsed": [
+      "Drive Belt"
+    ]
+  },
+  {
+    "_id": "INC-000051",
+    "machineId": "lathe-6",
+    "machineType": "Turning Center",
+    "date": "2025-07-23T17:44:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Operator reported poor surface finish during production. Inspection showed tool wear had exceeded acceptable limits causing chatter and dimensional inaccuracies. Tool replacement restored machining quality.",
+    "resolution": "Replaced worn cutting insert.",
+    "downtimeMinutes": 41,
+    "costInr": 6000,
+    "partsUsed": [
+      "Cutting Insert CNMG120408"
+    ]
+  },
+  {
+    "_id": "INC-000052",
+    "machineId": "lathe-5",
+    "machineType": "CNC Lathe",
+    "date": "2026-03-17T13:27:00",
+    "failureMode": "Power Failure",
+    "logText": "Unexpected voltage fluctuations caused repeated machine shutdowns. Electrical inspection revealed unstable power delivery to the spindle drive.",
+    "resolution": "Replaced faulty contactor.",
+    "downtimeMinutes": 48,
+    "costInr": 12000,
+    "partsUsed": [
+      "Power Supply Unit"
+    ]
+  },
+  {
+    "_id": "INC-000053",
+    "machineId": "lathe-5",
+    "machineType": "Industrial Drill Press",
+    "date": "2025-04-19T18:16:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Machine operated under excessive mechanical load for an extended period. Bearing temperatures increased rapidly until overload protection activated.",
+    "resolution": "Installed new bearing assembly.",
+    "downtimeMinutes": 54,
+    "costInr": 10000,
+    "partsUsed": [
+      "Spindle Bearing"
+    ]
+  },
+  {
+    "_id": "INC-000054",
+    "machineId": "lathe-1",
+    "machineType": "5-Axis CNC",
+    "date": "2025-12-25T14:47:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Replaced faulty contactor.",
+    "downtimeMinutes": 30,
+    "costInr": 18000,
+    "partsUsed": [
+      "Power Supply Unit"
+    ]
+  },
+  {
+    "_id": "INC-000055",
+    "machineId": "lathe-3",
+    "machineType": "Vertical Milling Machine",
+    "date": "2024-04-17T18:53:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Operator reported poor surface finish during production. Inspection showed tool wear had exceeded acceptable limits causing chatter and dimensional inaccuracies. Tool replacement restored machining quality.",
+    "resolution": "Replaced worn cutting insert.",
+    "downtimeMinutes": 32,
+    "costInr": 12000,
+    "partsUsed": [
+      "Cutting Insert CNMG120408"
+    ]
+  },
+  {
+    "_id": "INC-000056",
+    "machineId": "lathe-1",
+    "machineType": "5-Axis CNC",
+    "date": "2024-04-20T16:41:00",
+    "failureMode": "Power Failure",
+    "logText": "Unexpected voltage fluctuations caused repeated machine shutdowns. Electrical inspection revealed unstable power delivery to the spindle drive.",
+    "resolution": "Replaced faulty contactor.",
+    "downtimeMinutes": 22,
+    "costInr": 8000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000057",
+    "machineId": "lathe-2",
+    "machineType": "Turning Center",
+    "date": "2025-11-21T10:25:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Excessive tool wear detected during routine inspection. Cutting edge had degraded beyond specification leading to increased vibration and rough finish.",
+    "resolution": "Replaced worn cutting insert.",
+    "downtimeMinutes": 19,
+    "costInr": 12000,
+    "partsUsed": [
+      "Carbide Tool Bit"
+    ]
+  },
+  {
+    "_id": "INC-000058",
+    "machineId": "lathe-1",
+    "machineType": "Turning Center",
+    "date": "2024-11-01T01:24:00",
+    "failureMode": "Power Failure",
+    "logText": "Power interruptions occurred intermittently during production. Main supply wiring required replacement.",
+    "resolution": "Replaced faulty contactor.",
+    "downtimeMinutes": 35,
+    "costInr": 10000,
+    "partsUsed": [
+      "Power Cable"
+    ]
+  },
+  {
+    "_id": "INC-000059",
+    "machineId": "lathe-1",
+    "machineType": "Turning Center",
+    "date": "2024-09-18T00:34:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Feed rate exceeded recommended operating limits causing abnormal spindle loading.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 49,
+    "costInr": 8000,
+    "partsUsed": [
+      "Spindle Bearing"
+    ]
+  },
+  {
+    "_id": "INC-000060",
+    "machineId": "lathe-4",
+    "machineType": "CNC Lathe",
+    "date": "2025-06-23T05:14:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Feed rate exceeded recommended operating limits causing abnormal spindle loading.",
+    "resolution": "Installed new bearing assembly.",
+    "downtimeMinutes": 31,
+    "costInr": 18000,
+    "partsUsed": [
+      "Spindle Bearing"
+    ]
+  },
+  {
+    "_id": "INC-000061",
+    "machineId": "lathe-5",
+    "machineType": "CNC Lathe",
+    "date": "2025-07-20T20:34:00",
+    "failureMode": "Power Failure",
+    "logText": "Unexpected voltage fluctuations caused repeated machine shutdowns. Electrical inspection revealed unstable power delivery to the spindle drive.",
+    "resolution": "Tightened electrical connections.",
+    "downtimeMinutes": 53,
+    "costInr": 6000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000062",
+    "machineId": "lathe-5",
+    "machineType": "Vertical Milling Machine",
+    "date": "2024-04-27T18:49:00",
+    "failureMode": "Power Failure",
+    "logText": "Unexpected voltage fluctuations caused repeated machine shutdowns. Electrical inspection revealed unstable power delivery to the spindle drive.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 42,
+    "costInr": 15000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000063",
+    "machineId": "lathe-3",
+    "machineType": "5-Axis CNC",
+    "date": "2025-07-19T21:55:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Feed rate exceeded recommended operating limits causing abnormal spindle loading.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 20,
+    "costInr": 10000,
+    "partsUsed": [
+      "Spindle Bearing"
+    ]
+  },
+  {
+    "_id": "INC-000064",
+    "machineId": "lathe-1",
+    "machineType": "CNC Lathe",
+    "date": "2025-06-18T17:28:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Continuous overload produced excessive vibration and bearing stress.",
+    "resolution": "Adjusted feed rate and spindle alignment.",
+    "downtimeMinutes": 44,
+    "costInr": 6000,
+    "partsUsed": [
+      "Bearing Assembly"
+    ]
+  },
+  {
+    "_id": "INC-000065",
+    "machineId": "lathe-1",
+    "machineType": "CNC Machining Center",
+    "date": "2025-12-09T07:20:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Feed rate exceeded recommended operating limits causing abnormal spindle loading.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 41,
+    "costInr": 15000,
+    "partsUsed": [
+      "Spindle Bearing"
+    ]
+  },
+  {
+    "_id": "INC-000066",
+    "machineId": "lathe-4",
+    "machineType": "CNC Machining Center",
+    "date": "2025-08-13T15:57:00",
+    "failureMode": "Power Failure",
+    "logText": "Unexpected voltage fluctuations caused repeated machine shutdowns. Electrical inspection revealed unstable power delivery to the spindle drive.",
+    "resolution": "Tightened electrical connections.",
+    "downtimeMinutes": 22,
+    "costInr": 6000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000067",
+    "machineId": "lathe-5",
+    "machineType": "CNC Machining Center",
+    "date": "2025-05-22T10:55:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Tool life exceeded recommended threshold. Cutting forces increased significantly until tool replacement was performed.",
+    "resolution": "Changed tool holder and insert.",
+    "downtimeMinutes": 50,
+    "costInr": 15000,
+    "partsUsed": [
+      "Cutting Insert CNMG120408"
+    ]
+  },
+  {
+    "_id": "INC-000068",
+    "machineId": "lathe-5",
+    "machineType": "Industrial Drill Press",
+    "date": "2024-06-18T01:29:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Machine operated under excessive mechanical load for an extended period. Bearing temperatures increased rapidly until overload protection activated.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 28,
+    "costInr": 8000,
+    "partsUsed": [
+      "Drive Belt"
+    ]
+  },
+  {
+    "_id": "INC-000069",
+    "machineId": "lathe-2",
+    "machineType": "Industrial Drill Press",
+    "date": "2024-02-25T15:06:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Machine operated under excessive mechanical load for an extended period. Bearing temperatures increased rapidly until overload protection activated.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 33,
+    "costInr": 8000,
+    "partsUsed": [
+      "Spindle Bearing"
+    ]
+  },
+  {
+    "_id": "INC-000070",
+    "machineId": "lathe-4",
+    "machineType": "Turning Center",
+    "date": "2025-10-19T11:08:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Tool life exceeded recommended threshold. Cutting forces increased significantly until tool replacement was performed.",
+    "resolution": "Installed new carbide tool.",
+    "downtimeMinutes": 58,
+    "costInr": 18000,
+    "partsUsed": [
+      "Tool Insert TNMG160404"
+    ]
+  },
+  {
+    "_id": "INC-000071",
+    "machineId": "lathe-1",
+    "machineType": "Vertical Milling Machine",
+    "date": "2025-09-28T03:45:00",
+    "failureMode": "Power Failure",
+    "logText": "Unexpected voltage fluctuations caused repeated machine shutdowns. Electrical inspection revealed unstable power delivery to the spindle drive.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 21,
+    "costInr": 12000,
+    "partsUsed": [
+      "Power Supply Unit"
+    ]
+  },
+  {
+    "_id": "INC-000072",
+    "machineId": "lathe-1",
+    "machineType": "5-Axis CNC",
+    "date": "2024-09-12T11:05:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Tool life exceeded recommended threshold. Cutting forces increased significantly until tool replacement was performed.",
+    "resolution": "Replaced worn cutting insert.",
+    "downtimeMinutes": 34,
+    "costInr": 15000,
+    "partsUsed": [
+      "Tool Insert TNMG160404"
+    ]
+  },
+  {
+    "_id": "INC-000073",
+    "machineId": "lathe-5",
+    "machineType": "CNC Lathe",
+    "date": "2024-10-26T07:22:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Tightened electrical connections.",
+    "downtimeMinutes": 41,
+    "costInr": 18000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000074",
+    "machineId": "lathe-5",
+    "machineType": "CNC Machining Center",
+    "date": "2025-07-04T00:18:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Feed rate exceeded recommended operating limits causing abnormal spindle loading.",
+    "resolution": "Installed new bearing assembly.",
+    "downtimeMinutes": 44,
+    "costInr": 6000,
+    "partsUsed": [
+      "Spindle Bearing"
+    ]
+  },
+  {
+    "_id": "INC-000075",
+    "machineId": "lathe-4",
+    "machineType": "CNC Machining Center",
+    "date": "2025-05-11T03:11:00",
+    "failureMode": "Power Failure",
+    "logText": "Power interruptions occurred intermittently during production. Main supply wiring required replacement.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 19,
+    "costInr": 15000,
+    "partsUsed": [
+      "Power Cable"
+    ]
+  },
+  {
+    "_id": "INC-000076",
+    "machineId": "lathe-4",
+    "machineType": "CNC Machining Center",
+    "date": "2024-12-05T16:15:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 24,
+    "costInr": 18000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000077",
+    "machineId": "lathe-6",
+    "machineType": "5-Axis CNC",
+    "date": "2025-03-19T05:16:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Feed rate exceeded recommended operating limits causing abnormal spindle loading.",
+    "resolution": "Installed new bearing assembly.",
+    "downtimeMinutes": 20,
+    "costInr": 15000,
+    "partsUsed": [
+      "Bearing Assembly"
+    ]
+  },
+  {
+    "_id": "INC-000078",
+    "machineId": "lathe-3",
+    "machineType": "Vertical Milling Machine",
+    "date": "2024-05-09T09:28:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Machine operated under excessive mechanical load for an extended period. Bearing temperatures increased rapidly until overload protection activated.",
+    "resolution": "Adjusted feed rate and spindle alignment.",
+    "downtimeMinutes": 49,
+    "costInr": 12000,
+    "partsUsed": [
+      "Drive Belt"
+    ]
+  },
+  {
+    "_id": "INC-000079",
+    "machineId": "lathe-4",
+    "machineType": "Turning Center",
+    "date": "2024-03-17T16:26:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Machine operated under excessive mechanical load for an extended period. Bearing temperatures increased rapidly until overload protection activated.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 46,
+    "costInr": 8000,
+    "partsUsed": [
+      "Drive Belt"
+    ]
+  },
+  {
+    "_id": "INC-000080",
+    "machineId": "lathe-4",
+    "machineType": "Industrial Drill Press",
+    "date": "2024-08-14T10:00:00",
+    "failureMode": "Power Failure",
+    "logText": "Unexpected voltage fluctuations caused repeated machine shutdowns. Electrical inspection revealed unstable power delivery to the spindle drive.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 45,
+    "costInr": 10000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000081",
+    "machineId": "lathe-2",
+    "machineType": "CNC Machining Center",
+    "date": "2026-03-06T15:55:00",
+    "failureMode": "Power Failure",
+    "logText": "Power interruptions occurred intermittently during production. Main supply wiring required replacement.",
+    "resolution": "Replaced faulty contactor.",
+    "downtimeMinutes": 53,
+    "costInr": 18000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000082",
+    "machineId": "lathe-1",
+    "machineType": "CNC Lathe",
+    "date": "2025-09-17T09:18:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Continuous overload produced excessive vibration and bearing stress.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 16,
+    "costInr": 10000,
+    "partsUsed": [
+      "Drive Belt"
+    ]
+  },
+  {
+    "_id": "INC-000083",
+    "machineId": "lathe-2",
+    "machineType": "CNC Lathe",
+    "date": "2024-02-18T03:33:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Excessive tool wear detected during routine inspection. Cutting edge had degraded beyond specification leading to increased vibration and rough finish.",
+    "resolution": "Installed new carbide tool.",
+    "downtimeMinutes": 17,
+    "costInr": 15000,
+    "partsUsed": [
+      "Carbide Tool Bit"
+    ]
+  },
+  {
+    "_id": "INC-000084",
+    "machineId": "lathe-6",
+    "machineType": "Industrial Drill Press",
+    "date": "2025-04-25T15:23:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 49,
+    "costInr": 18000,
+    "partsUsed": [
+      "Power Cable"
+    ]
+  },
+  {
+    "_id": "INC-000085",
+    "machineId": "lathe-6",
+    "machineType": "CNC Machining Center",
+    "date": "2025-10-18T00:00:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Excessive tool wear detected during routine inspection. Cutting edge had degraded beyond specification leading to increased vibration and rough finish.",
+    "resolution": "Replaced worn cutting insert.",
+    "downtimeMinutes": 48,
+    "costInr": 8000,
+    "partsUsed": [
+      "Carbide Tool Bit"
+    ]
+  },
+  {
+    "_id": "INC-000086",
+    "machineId": "lathe-3",
+    "machineType": "CNC Lathe",
+    "date": "2024-09-06T23:57:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Feed rate exceeded recommended operating limits causing abnormal spindle loading.",
+    "resolution": "Installed new bearing assembly.",
+    "downtimeMinutes": 58,
+    "costInr": 12000,
+    "partsUsed": [
+      "Bearing Assembly"
+    ]
+  },
+  {
+    "_id": "INC-000087",
+    "machineId": "lathe-1",
+    "machineType": "CNC Lathe",
+    "date": "2025-05-30T20:28:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Excessive tool wear detected during routine inspection. Cutting edge had degraded beyond specification leading to increased vibration and rough finish.",
+    "resolution": "Replaced worn cutting insert.",
+    "downtimeMinutes": 53,
+    "costInr": 15000,
+    "partsUsed": [
+      "Cutting Insert CNMG120408"
+    ]
+  },
+  {
+    "_id": "INC-000088",
+    "machineId": "lathe-1",
+    "machineType": "Industrial Drill Press",
+    "date": "2026-04-17T07:26:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 27,
+    "costInr": 6000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000089",
+    "machineId": "lathe-2",
+    "machineType": "Vertical Milling Machine",
+    "date": "2025-03-29T04:44:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 30,
+    "costInr": 8000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000090",
+    "machineId": "lathe-5",
+    "machineType": "5-Axis CNC",
+    "date": "2024-02-23T22:00:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 22,
+    "costInr": 18000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000091",
+    "machineId": "lathe-4",
+    "machineType": "Vertical Milling Machine",
+    "date": "2025-03-12T03:29:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 22,
+    "costInr": 18000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000092",
+    "machineId": "lathe-2",
+    "machineType": "Industrial Drill Press",
+    "date": "2024-05-30T06:19:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 60,
+    "costInr": 8000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000093",
+    "machineId": "lathe-1",
+    "machineType": "CNC Lathe",
+    "date": "2025-03-09T02:32:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 23,
+    "costInr": 6000,
+    "partsUsed": [
+      "CF-220 Coolant Filter"
+    ]
+  },
+  {
+    "_id": "INC-000094",
+    "machineId": "lathe-6",
+    "machineType": "Industrial Drill Press",
+    "date": "2025-11-23T19:43:00",
+    "failureMode": "Power Failure",
+    "logText": "Power interruptions occurred intermittently during production. Main supply wiring required replacement.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 58,
+    "costInr": 15000,
+    "partsUsed": [
+      "Power Cable"
+    ]
+  },
+  {
+    "_id": "INC-000095",
+    "machineId": "lathe-3",
+    "machineType": "Turning Center",
+    "date": "2025-11-16T03:17:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Operator reported poor surface finish during production. Inspection showed tool wear had exceeded acceptable limits causing chatter and dimensional inaccuracies. Tool replacement restored machining quality.",
+    "resolution": "Replaced worn cutting insert.",
+    "downtimeMinutes": 28,
+    "costInr": 10000,
+    "partsUsed": [
+      "Cutting Insert CNMG120408"
+    ]
+  },
+  {
+    "_id": "INC-000096",
+    "machineId": "lathe-1",
+    "machineType": "Industrial Drill Press",
+    "date": "2024-10-27T15:49:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Replaced faulty contactor.",
+    "downtimeMinutes": 17,
+    "costInr": 18000,
+    "partsUsed": [
+      "Power Supply Unit"
+    ]
+  },
+  {
+    "_id": "INC-000097",
+    "machineId": "lathe-4",
+    "machineType": "5-Axis CNC",
+    "date": "2025-07-14T03:22:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 28,
+    "costInr": 10000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000098",
+    "machineId": "lathe-1",
+    "machineType": "CNC Machining Center",
+    "date": "2025-03-29T22:01:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Feed rate exceeded recommended operating limits causing abnormal spindle loading.",
+    "resolution": "Adjusted feed rate and spindle alignment.",
+    "downtimeMinutes": 59,
+    "costInr": 10000,
+    "partsUsed": [
+      "Bearing Assembly"
+    ]
+  },
+  {
+    "_id": "INC-000099",
+    "machineId": "lathe-6",
+    "machineType": "Vertical Milling Machine",
+    "date": "2025-08-29T19:38:00",
+    "failureMode": "Power Failure",
+    "logText": "Unexpected voltage fluctuations caused repeated machine shutdowns. Electrical inspection revealed unstable power delivery to the spindle drive.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 33,
+    "costInr": 12000,
+    "partsUsed": [
+      "Power Cable"
+    ]
+  },
+  {
+    "_id": "INC-000100",
+    "machineId": "lathe-6",
+    "machineType": "Industrial Drill Press",
+    "date": "2025-10-03T21:53:00",
+    "failureMode": "Power Failure",
+    "logText": "Power interruptions occurred intermittently during production. Main supply wiring required replacement.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 39,
+    "costInr": 12000,
+    "partsUsed": [
+      "Power Supply Unit"
+    ]
+  },
+  {
+    "_id": "INC-000101",
+    "machineId": "lathe-3",
+    "machineType": "CNC Lathe",
+    "date": "2026-03-03T04:16:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Machine operated under excessive mechanical load for an extended period. Bearing temperatures increased rapidly until overload protection activated.",
+    "resolution": "Adjusted feed rate and spindle alignment.",
+    "downtimeMinutes": 51,
+    "costInr": 15000,
+    "partsUsed": [
+      "Drive Belt"
+    ]
+  },
+  {
+    "_id": "INC-000102",
+    "machineId": "lathe-4",
+    "machineType": "CNC Machining Center",
+    "date": "2024-11-24T07:05:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Feed rate exceeded recommended operating limits causing abnormal spindle loading.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 26,
+    "costInr": 18000,
+    "partsUsed": [
+      "Spindle Bearing"
+    ]
+  },
+  {
+    "_id": "INC-000103",
+    "machineId": "lathe-1",
+    "machineType": "Turning Center",
+    "date": "2025-09-28T10:27:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Operator reported poor surface finish during production. Inspection showed tool wear had exceeded acceptable limits causing chatter and dimensional inaccuracies. Tool replacement restored machining quality.",
+    "resolution": "Changed tool holder and insert.",
+    "downtimeMinutes": 35,
+    "costInr": 18000,
+    "partsUsed": [
+      "Tool Insert TNMG160404"
+    ]
+  },
+  {
+    "_id": "INC-000104",
+    "machineId": "lathe-5",
+    "machineType": "Turning Center",
+    "date": "2025-05-22T15:50:00",
+    "failureMode": "Power Failure",
+    "logText": "Unexpected voltage fluctuations caused repeated machine shutdowns. Electrical inspection revealed unstable power delivery to the spindle drive.",
+    "resolution": "Tightened electrical connections.",
+    "downtimeMinutes": 29,
+    "costInr": 6000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000105",
+    "machineId": "lathe-5",
+    "machineType": "CNC Machining Center",
+    "date": "2024-05-24T00:42:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Replaced faulty contactor.",
+    "downtimeMinutes": 52,
+    "costInr": 12000,
+    "partsUsed": [
+      "Power Cable"
+    ]
+  },
+  {
+    "_id": "INC-000106",
+    "machineId": "lathe-3",
+    "machineType": "Industrial Drill Press",
+    "date": "2024-06-25T00:19:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 40,
+    "costInr": 15000,
+    "partsUsed": [
+      "CF-220 Coolant Filter"
+    ]
+  },
+  {
+    "_id": "INC-000107",
+    "machineId": "lathe-5",
+    "machineType": "Industrial Drill Press",
+    "date": "2025-10-03T02:55:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 43,
+    "costInr": 10000,
+    "partsUsed": [
+      "CF-220 Coolant Filter"
+    ]
+  },
+  {
+    "_id": "INC-000108",
+    "machineId": "lathe-4",
+    "machineType": "Industrial Drill Press",
+    "date": "2024-05-06T10:02:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 36,
+    "costInr": 10000,
+    "partsUsed": [
+      "CF-220 Coolant Filter"
+    ]
+  },
+  {
+    "_id": "INC-000109",
+    "machineId": "lathe-4",
+    "machineType": "CNC Lathe",
+    "date": "2024-10-23T03:14:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 44,
+    "costInr": 15000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000110",
+    "machineId": "lathe-2",
+    "machineType": "Industrial Drill Press",
+    "date": "2025-10-20T16:38:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 58,
+    "costInr": 18000,
+    "partsUsed": [
+      "CF-220 Coolant Filter"
+    ]
+  },
+  {
+    "_id": "INC-000111",
+    "machineId": "lathe-6",
+    "machineType": "Vertical Milling Machine",
+    "date": "2025-11-10T05:38:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Feed rate exceeded recommended operating limits causing abnormal spindle loading.",
+    "resolution": "Installed new bearing assembly.",
+    "downtimeMinutes": 32,
+    "costInr": 12000,
+    "partsUsed": [
+      "Spindle Bearing"
+    ]
+  },
+  {
+    "_id": "INC-000112",
+    "machineId": "lathe-3",
+    "machineType": "Turning Center",
+    "date": "2024-02-13T12:38:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 57,
+    "costInr": 6000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000113",
+    "machineId": "lathe-4",
+    "machineType": "Turning Center",
+    "date": "2024-10-13T06:45:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 19,
+    "costInr": 8000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000114",
+    "machineId": "lathe-5",
+    "machineType": "Industrial Drill Press",
+    "date": "2024-05-26T09:20:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 20,
+    "costInr": 8000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000115",
+    "machineId": "lathe-4",
+    "machineType": "CNC Machining Center",
+    "date": "2024-09-11T16:13:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 15,
+    "costInr": 12000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000116",
+    "machineId": "lathe-3",
+    "machineType": "CNC Machining Center",
+    "date": "2024-05-23T12:19:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 26,
+    "costInr": 12000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000117",
+    "machineId": "lathe-2",
+    "machineType": "Vertical Milling Machine",
+    "date": "2025-06-20T08:28:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 44,
+    "costInr": 12000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000118",
+    "machineId": "lathe-4",
+    "machineType": "CNC Lathe",
+    "date": "2024-03-25T19:48:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 19,
+    "costInr": 10000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000119",
+    "machineId": "lathe-6",
+    "machineType": "CNC Machining Center",
+    "date": "2025-02-24T19:34:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 35,
+    "costInr": 10000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000120",
+    "machineId": "lathe-2",
+    "machineType": "Turning Center",
+    "date": "2024-09-01T15:05:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 54,
+    "costInr": 12000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000121",
+    "machineId": "lathe-4",
+    "machineType": "CNC Lathe",
+    "date": "2025-03-31T01:52:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 47,
+    "costInr": 15000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000122",
+    "machineId": "lathe-4",
+    "machineType": "Vertical Milling Machine",
+    "date": "2024-12-21T20:37:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 19,
+    "costInr": 15000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000123",
+    "machineId": "lathe-3",
+    "machineType": "Vertical Milling Machine",
+    "date": "2024-06-30T10:11:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 20,
+    "costInr": 6000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000124",
+    "machineId": "lathe-2",
+    "machineType": "Vertical Milling Machine",
+    "date": "2024-11-12T07:35:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 17,
+    "costInr": 15000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000125",
+    "machineId": "lathe-2",
+    "machineType": "Turning Center",
+    "date": "2024-02-13T20:48:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 48,
+    "costInr": 12000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000126",
+    "machineId": "lathe-1",
+    "machineType": "CNC Machining Center",
+    "date": "2025-05-11T03:02:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 15,
+    "costInr": 15000,
+    "partsUsed": [
+      "CF-220 Coolant Filter"
+    ]
+  },
+  {
+    "_id": "INC-000127",
+    "machineId": "lathe-1",
+    "machineType": "5-Axis CNC",
+    "date": "2025-02-07T19:47:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 45,
+    "costInr": 8000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000128",
+    "machineId": "lathe-4",
+    "machineType": "Industrial Drill Press",
+    "date": "2024-05-02T00:50:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 24,
+    "costInr": 8000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000129",
+    "machineId": "lathe-3",
+    "machineType": "CNC Lathe",
+    "date": "2026-03-10T13:39:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Excessive tool wear detected during routine inspection. Cutting edge had degraded beyond specification leading to increased vibration and rough finish.",
+    "resolution": "Changed tool holder and insert.",
+    "downtimeMinutes": 38,
+    "costInr": 18000,
+    "partsUsed": [
+      "Cutting Insert CNMG120408"
+    ]
+  },
+  {
+    "_id": "INC-000130",
+    "machineId": "lathe-3",
+    "machineType": "Turning Center",
+    "date": "2026-03-05T22:11:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 51,
+    "costInr": 10000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000131",
+    "machineId": "lathe-4",
+    "machineType": "5-Axis CNC",
+    "date": "2025-02-18T16:33:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 24,
+    "costInr": 8000,
+    "partsUsed": [
+      "CF-220 Coolant Filter"
+    ]
+  },
+  {
+    "_id": "INC-000132",
+    "machineId": "lathe-3",
+    "machineType": "CNC Lathe",
+    "date": "2025-11-24T00:48:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 17,
+    "costInr": 6000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000133",
+    "machineId": "lathe-1",
+    "machineType": "Vertical Milling Machine",
+    "date": "2025-05-20T10:09:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 35,
+    "costInr": 10000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000134",
+    "machineId": "lathe-1",
+    "machineType": "CNC Machining Center",
+    "date": "2025-07-02T22:12:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 15,
+    "costInr": 6000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000135",
+    "machineId": "lathe-4",
+    "machineType": "5-Axis CNC",
+    "date": "2026-02-22T07:45:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 50,
+    "costInr": 8000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000136",
+    "machineId": "lathe-6",
+    "machineType": "Industrial Drill Press",
+    "date": "2025-02-09T22:01:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 36,
+    "costInr": 8000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000137",
+    "machineId": "lathe-2",
+    "machineType": "CNC Lathe",
+    "date": "2024-06-07T08:31:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 29,
+    "costInr": 10000,
+    "partsUsed": [
+      "CF-220 Coolant Filter"
+    ]
+  },
+  {
+    "_id": "INC-000138",
+    "machineId": "lathe-5",
+    "machineType": "CNC Machining Center",
+    "date": "2024-11-08T21:02:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 30,
+    "costInr": 6000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000139",
+    "machineId": "lathe-4",
+    "machineType": "Industrial Drill Press",
+    "date": "2026-04-23T19:32:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 49,
+    "costInr": 18000,
+    "partsUsed": [
+      "CF-220 Coolant Filter"
+    ]
+  },
+  {
+    "_id": "INC-000140",
+    "machineId": "lathe-2",
+    "machineType": "CNC Machining Center",
+    "date": "2025-04-05T18:58:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 16,
+    "costInr": 8000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000141",
+    "machineId": "lathe-3",
+    "machineType": "CNC Lathe",
+    "date": "2024-03-15T09:33:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 36,
+    "costInr": 15000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000142",
+    "machineId": "lathe-6",
+    "machineType": "CNC Lathe",
+    "date": "2025-12-28T12:27:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 59,
+    "costInr": 6000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000143",
+    "machineId": "lathe-3",
+    "machineType": "Vertical Milling Machine",
+    "date": "2024-06-01T22:19:00",
+    "failureMode": "Power Failure",
+    "logText": "Power interruptions occurred intermittently during production. Main supply wiring required replacement.",
+    "resolution": "Tightened electrical connections.",
+    "downtimeMinutes": 45,
+    "costInr": 8000,
+    "partsUsed": [
+      "Power Cable"
+    ]
+  },
+  {
+    "_id": "INC-000144",
+    "machineId": "lathe-6",
+    "machineType": "Vertical Milling Machine",
+    "date": "2026-04-10T05:46:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Tightened electrical connections.",
+    "downtimeMinutes": 18,
+    "costInr": 8000,
+    "partsUsed": [
+      "Power Cable"
+    ]
+  },
+  {
+    "_id": "INC-000145",
+    "machineId": "lathe-6",
+    "machineType": "CNC Machining Center",
+    "date": "2025-10-05T08:04:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 27,
+    "costInr": 15000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000146",
+    "machineId": "lathe-5",
+    "machineType": "Turning Center",
+    "date": "2025-02-21T18:14:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 44,
+    "costInr": 6000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000147",
+    "machineId": "lathe-1",
+    "machineType": "Turning Center",
+    "date": "2024-10-23T22:36:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 59,
+    "costInr": 10000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000148",
+    "machineId": "lathe-4",
+    "machineType": "Industrial Drill Press",
+    "date": "2024-03-29T10:06:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 22,
+    "costInr": 15000,
+    "partsUsed": [
+      "CF-220 Coolant Filter"
+    ]
+  },
+  {
+    "_id": "INC-000149",
+    "machineId": "lathe-1",
+    "machineType": "5-Axis CNC",
+    "date": "2024-04-19T03:16:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 37,
+    "costInr": 10000,
+    "partsUsed": [
+      "CF-220 Coolant Filter"
+    ]
+  },
+  {
+    "_id": "INC-000150",
+    "machineId": "lathe-2",
+    "machineType": "Industrial Drill Press",
+    "date": "2025-04-19T03:35:00",
+    "failureMode": "Power Failure",
+    "logText": "Power interruptions occurred intermittently during production. Main supply wiring required replacement.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 27,
+    "costInr": 10000,
+    "partsUsed": [
+      "Power Cable"
+    ]
+  },
+  {
+    "_id": "INC-000151",
+    "machineId": "lathe-1",
+    "machineType": "Vertical Milling Machine",
+    "date": "2025-12-01T09:45:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 42,
+    "costInr": 15000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000152",
+    "machineId": "lathe-1",
+    "machineType": "Turning Center",
+    "date": "2025-08-19T04:27:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 27,
+    "costInr": 18000,
+    "partsUsed": [
+      "CF-220 Coolant Filter"
+    ]
+  },
+  {
+    "_id": "INC-000153",
+    "machineId": "lathe-2",
+    "machineType": "CNC Lathe",
+    "date": "2024-06-19T16:45:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 34,
+    "costInr": 12000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000154",
+    "machineId": "lathe-3",
+    "machineType": "Turning Center",
+    "date": "2025-04-14T12:45:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 23,
+    "costInr": 6000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000155",
+    "machineId": "lathe-1",
+    "machineType": "5-Axis CNC",
+    "date": "2024-06-23T05:01:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Tool life exceeded recommended threshold. Cutting forces increased significantly until tool replacement was performed.",
+    "resolution": "Replaced worn cutting insert.",
+    "downtimeMinutes": 55,
+    "costInr": 12000,
+    "partsUsed": [
+      "Cutting Insert CNMG120408"
+    ]
+  },
+  {
+    "_id": "INC-000156",
+    "machineId": "lathe-6",
+    "machineType": "Turning Center",
+    "date": "2025-06-18T02:37:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 54,
+    "costInr": 15000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000157",
+    "machineId": "lathe-5",
+    "machineType": "Industrial Drill Press",
+    "date": "2024-10-02T08:09:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 41,
+    "costInr": 18000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000158",
+    "machineId": "lathe-6",
+    "machineType": "Vertical Milling Machine",
+    "date": "2024-07-15T16:13:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 29,
+    "costInr": 18000,
+    "partsUsed": [
+      "CF-220 Coolant Filter"
+    ]
+  },
+  {
+    "_id": "INC-000159",
+    "machineId": "lathe-3",
+    "machineType": "CNC Machining Center",
+    "date": "2025-05-07T17:21:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 32,
+    "costInr": 12000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000160",
+    "machineId": "lathe-2",
+    "machineType": "Industrial Drill Press",
+    "date": "2024-09-30T05:05:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 29,
+    "costInr": 12000,
+    "partsUsed": [
+      "CF-220 Coolant Filter"
+    ]
+  },
+  {
+    "_id": "INC-000161",
+    "machineId": "lathe-6",
+    "machineType": "CNC Lathe",
+    "date": "2024-09-13T07:49:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 23,
+    "costInr": 6000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000162",
+    "machineId": "lathe-4",
+    "machineType": "CNC Machining Center",
+    "date": "2024-01-07T02:15:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 57,
+    "costInr": 10000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000163",
+    "machineId": "lathe-5",
+    "machineType": "5-Axis CNC",
+    "date": "2025-02-23T03:00:00",
+    "failureMode": "Power Failure",
+    "logText": "Power interruptions occurred intermittently during production. Main supply wiring required replacement.",
+    "resolution": "Replaced faulty contactor.",
+    "downtimeMinutes": 55,
+    "costInr": 18000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000164",
+    "machineId": "lathe-3",
+    "machineType": "5-Axis CNC",
+    "date": "2024-07-15T11:17:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 56,
+    "costInr": 8000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000165",
+    "machineId": "lathe-4",
+    "machineType": "Turning Center",
+    "date": "2026-03-08T13:07:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 49,
+    "costInr": 8000,
+    "partsUsed": [
+      "CF-220 Coolant Filter"
+    ]
+  },
+  {
+    "_id": "INC-000166",
+    "machineId": "lathe-4",
+    "machineType": "CNC Lathe",
+    "date": "2025-07-28T01:54:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 21,
+    "costInr": 8000,
+    "partsUsed": [
+      "CF-220 Coolant Filter"
+    ]
+  },
+  {
+    "_id": "INC-000167",
+    "machineId": "lathe-5",
+    "machineType": "Vertical Milling Machine",
+    "date": "2024-11-01T12:28:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 41,
+    "costInr": 6000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000168",
+    "machineId": "lathe-2",
+    "machineType": "Industrial Drill Press",
+    "date": "2025-06-25T06:42:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 53,
+    "costInr": 15000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000169",
+    "machineId": "lathe-1",
+    "machineType": "CNC Lathe",
+    "date": "2024-05-06T21:14:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 24,
+    "costInr": 18000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000170",
+    "machineId": "lathe-2",
+    "machineType": "Vertical Milling Machine",
+    "date": "2024-10-29T03:08:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 35,
+    "costInr": 15000,
+    "partsUsed": [
+      "CF-220 Coolant Filter"
+    ]
+  },
+  {
+    "_id": "INC-000171",
+    "machineId": "lathe-2",
+    "machineType": "CNC Machining Center",
+    "date": "2025-08-17T00:43:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Excessive tool wear detected during routine inspection. Cutting edge had degraded beyond specification leading to increased vibration and rough finish.",
+    "resolution": "Replaced worn cutting insert.",
+    "downtimeMinutes": 45,
+    "costInr": 10000,
+    "partsUsed": [
+      "Carbide Tool Bit"
+    ]
+  },
+  {
+    "_id": "INC-000172",
+    "machineId": "lathe-1",
+    "machineType": "Turning Center",
+    "date": "2025-04-14T03:57:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 20,
+    "costInr": 6000,
+    "partsUsed": [
+      "CF-220 Coolant Filter"
+    ]
+  },
+  {
+    "_id": "INC-000173",
+    "machineId": "lathe-3",
+    "machineType": "CNC Machining Center",
+    "date": "2025-01-21T16:55:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 16,
+    "costInr": 6000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000174",
+    "machineId": "lathe-5",
+    "machineType": "Vertical Milling Machine",
+    "date": "2025-01-31T22:34:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 57,
+    "costInr": 10000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000175",
+    "machineId": "lathe-6",
+    "machineType": "Vertical Milling Machine",
+    "date": "2025-08-27T10:49:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 41,
+    "costInr": 15000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000176",
+    "machineId": "lathe-2",
+    "machineType": "5-Axis CNC",
+    "date": "2026-03-27T12:23:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 34,
+    "costInr": 8000,
+    "partsUsed": [
+      "CF-220 Coolant Filter"
+    ]
+  },
+  {
+    "_id": "INC-000177",
+    "machineId": "lathe-3",
+    "machineType": "Turning Center",
+    "date": "2025-10-22T10:32:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 51,
+    "costInr": 12000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000178",
+    "machineId": "lathe-3",
+    "machineType": "Turning Center",
+    "date": "2024-07-20T02:06:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 45,
+    "costInr": 18000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000179",
+    "machineId": "lathe-4",
+    "machineType": "Vertical Milling Machine",
+    "date": "2025-08-16T07:06:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 24,
+    "costInr": 15000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000180",
+    "machineId": "lathe-3",
+    "machineType": "Vertical Milling Machine",
+    "date": "2025-08-09T08:21:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 37,
+    "costInr": 12000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000181",
+    "machineId": "lathe-5",
+    "machineType": "Turning Center",
+    "date": "2025-11-08T13:16:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 60,
+    "costInr": 18000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000182",
+    "machineId": "lathe-3",
+    "machineType": "5-Axis CNC",
+    "date": "2025-11-15T20:01:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 15,
+    "costInr": 6000,
+    "partsUsed": [
+      "CF-220 Coolant Filter"
+    ]
+  },
+  {
+    "_id": "INC-000183",
+    "machineId": "lathe-2",
+    "machineType": "CNC Machining Center",
+    "date": "2025-09-25T11:54:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 17,
+    "costInr": 18000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000184",
+    "machineId": "lathe-2",
+    "machineType": "Vertical Milling Machine",
+    "date": "2025-03-07T00:44:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 56,
+    "costInr": 18000,
+    "partsUsed": [
+      "CF-220 Coolant Filter"
+    ]
+  },
+  {
+    "_id": "INC-000185",
+    "machineId": "lathe-2",
+    "machineType": "Turning Center",
+    "date": "2024-09-25T20:27:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 22,
+    "costInr": 18000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000186",
+    "machineId": "lathe-6",
+    "machineType": "CNC Machining Center",
+    "date": "2026-04-29T19:27:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 33,
+    "costInr": 6000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000187",
+    "machineId": "lathe-5",
+    "machineType": "Vertical Milling Machine",
+    "date": "2024-04-09T11:38:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 37,
+    "costInr": 10000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000188",
+    "machineId": "lathe-6",
+    "machineType": "5-Axis CNC",
+    "date": "2025-02-24T13:42:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 60,
+    "costInr": 18000,
+    "partsUsed": [
+      "CF-220 Coolant Filter"
+    ]
+  },
+  {
+    "_id": "INC-000189",
+    "machineId": "lathe-2",
+    "machineType": "CNC Lathe",
+    "date": "2025-10-29T07:23:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 40,
+    "costInr": 12000,
+    "partsUsed": [
+      "CF-220 Coolant Filter"
+    ]
+  },
+  {
+    "_id": "INC-000190",
+    "machineId": "lathe-4",
+    "machineType": "Turning Center",
+    "date": "2025-10-22T22:36:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 55,
+    "costInr": 8000,
+    "partsUsed": [
+      "CF-220 Coolant Filter"
+    ]
+  },
+  {
+    "_id": "INC-000191",
+    "machineId": "lathe-6",
+    "machineType": "Vertical Milling Machine",
+    "date": "2025-02-15T17:04:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 28,
+    "costInr": 12000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000192",
+    "machineId": "lathe-2",
+    "machineType": "5-Axis CNC",
+    "date": "2026-01-25T23:43:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 57,
+    "costInr": 18000,
+    "partsUsed": [
+      "CF-220 Coolant Filter"
+    ]
+  },
+  {
+    "_id": "INC-000193",
+    "machineId": "lathe-5",
+    "machineType": "5-Axis CNC",
+    "date": "2024-05-12T07:09:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 41,
+    "costInr": 8000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000194",
+    "machineId": "lathe-6",
+    "machineType": "CNC Lathe",
+    "date": "2025-07-30T16:25:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 55,
+    "costInr": 15000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000195",
+    "machineId": "lathe-1",
+    "machineType": "CNC Lathe",
+    "date": "2024-07-06T07:34:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 48,
+    "costInr": 8000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000196",
+    "machineId": "lathe-2",
+    "machineType": "CNC Lathe",
+    "date": "2024-11-30T21:43:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Operator reported poor surface finish during production. Inspection showed tool wear had exceeded acceptable limits causing chatter and dimensional inaccuracies. Tool replacement restored machining quality.",
+    "resolution": "Installed new carbide tool.",
+    "downtimeMinutes": 54,
+    "costInr": 12000,
+    "partsUsed": [
+      "Carbide Tool Bit"
+    ]
+  },
+  {
+    "_id": "INC-000197",
+    "machineId": "lathe-5",
+    "machineType": "Vertical Milling Machine",
+    "date": "2024-06-21T18:40:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 52,
+    "costInr": 6000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000198",
+    "machineId": "lathe-2",
+    "machineType": "Turning Center",
+    "date": "2024-12-09T19:32:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 54,
+    "costInr": 15000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000199",
+    "machineId": "lathe-2",
+    "machineType": "5-Axis CNC",
+    "date": "2026-01-17T15:39:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 34,
+    "costInr": 18000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000200",
+    "machineId": "lathe-5",
+    "machineType": "Vertical Milling Machine",
+    "date": "2024-02-13T16:35:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 50,
+    "costInr": 18000,
+    "partsUsed": [
+      "CF-220 Coolant Filter"
+    ]
+  },
+  {
+    "_id": "INC-000201",
+    "machineId": "lathe-4",
+    "machineType": "Industrial Drill Press",
+    "date": "2026-02-18T05:55:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 58,
+    "costInr": 18000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000202",
+    "machineId": "lathe-4",
+    "machineType": "Vertical Milling Machine",
+    "date": "2024-11-15T23:17:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 39,
+    "costInr": 10000,
+    "partsUsed": [
+      "CF-220 Coolant Filter"
+    ]
+  },
+  {
+    "_id": "INC-000203",
+    "machineId": "lathe-3",
+    "machineType": "CNC Lathe",
+    "date": "2025-01-02T01:59:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 36,
+    "costInr": 6000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000204",
+    "machineId": "lathe-4",
+    "machineType": "Vertical Milling Machine",
+    "date": "2026-02-02T11:09:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 26,
+    "costInr": 15000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000205",
+    "machineId": "lathe-2",
+    "machineType": "Turning Center",
+    "date": "2024-11-29T01:50:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 42,
+    "costInr": 15000,
+    "partsUsed": [
+      "CF-220 Coolant Filter"
+    ]
+  },
+  {
+    "_id": "INC-000206",
+    "machineId": "lathe-6",
+    "machineType": "Industrial Drill Press",
+    "date": "2025-07-19T10:26:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 30,
+    "costInr": 15000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000207",
+    "machineId": "lathe-5",
+    "machineType": "Vertical Milling Machine",
+    "date": "2024-11-20T17:45:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 49,
+    "costInr": 6000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000208",
+    "machineId": "lathe-1",
+    "machineType": "CNC Lathe",
+    "date": "2024-09-07T20:30:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 29,
+    "costInr": 6000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000209",
+    "machineId": "lathe-6",
+    "machineType": "Turning Center",
+    "date": "2026-03-04T08:35:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 27,
+    "costInr": 15000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000210",
+    "machineId": "lathe-1",
+    "machineType": "5-Axis CNC",
+    "date": "2024-06-16T02:37:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 46,
+    "costInr": 15000,
+    "partsUsed": [
+      "CF-220 Coolant Filter"
+    ]
+  },
+  {
+    "_id": "INC-000211",
+    "machineId": "lathe-6",
+    "machineType": "Vertical Milling Machine",
+    "date": "2024-02-18T18:29:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 21,
+    "costInr": 8000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000212",
+    "machineId": "lathe-4",
+    "machineType": "5-Axis CNC",
+    "date": "2026-03-06T02:40:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 36,
+    "costInr": 8000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000213",
+    "machineId": "lathe-4",
+    "machineType": "Turning Center",
+    "date": "2025-09-16T04:27:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 33,
+    "costInr": 6000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000214",
+    "machineId": "lathe-5",
+    "machineType": "Industrial Drill Press",
+    "date": "2024-04-05T11:16:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Replaced faulty contactor.",
+    "downtimeMinutes": 23,
+    "costInr": 10000,
+    "partsUsed": [
+      "Power Cable"
+    ]
+  },
+  {
+    "_id": "INC-000215",
+    "machineId": "lathe-2",
+    "machineType": "5-Axis CNC",
+    "date": "2024-04-27T05:27:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 58,
+    "costInr": 8000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000216",
+    "machineId": "lathe-1",
+    "machineType": "CNC Machining Center",
+    "date": "2024-09-26T04:44:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Replaced coolant filter cartridge.",
+    "downtimeMinutes": 57,
+    "costInr": 18000,
+    "partsUsed": [
+      "CF-220 Coolant Filter"
+    ]
+  },
+  {
+    "_id": "INC-000217",
+    "machineId": "lathe-1",
+    "machineType": "Turning Center",
+    "date": "2025-03-11T01:48:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 49,
+    "costInr": 10000,
+    "partsUsed": [
+      "Radiator Hose"
+    ]
+  },
+  {
+    "_id": "INC-000218",
+    "machineId": "lathe-2",
+    "machineType": "Industrial Drill Press",
+    "date": "2026-03-09T08:37:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Machine operated under excessive mechanical load for an extended period. Bearing temperatures increased rapidly until overload protection activated.",
+    "resolution": "Adjusted feed rate and spindle alignment.",
+    "downtimeMinutes": 37,
+    "costInr": 8000,
+    "partsUsed": [
+      "Bearing Assembly"
+    ]
+  },
+  {
+    "_id": "INC-000219",
+    "machineId": "lathe-4",
+    "machineType": "CNC Lathe",
+    "date": "2026-04-06T10:49:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Tool life exceeded recommended threshold. Cutting forces increased significantly until tool replacement was performed.",
+    "resolution": "Changed tool holder and insert.",
+    "downtimeMinutes": 24,
+    "costInr": 15000,
+    "partsUsed": [
+      "Carbide Tool Bit"
+    ]
+  },
+  {
+    "_id": "INC-000220",
+    "machineId": "lathe-3",
+    "machineType": "Vertical Milling Machine",
+    "date": "2026-02-02T06:29:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 44,
+    "costInr": 12000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000221",
+    "machineId": "lathe-6",
+    "machineType": "CNC Machining Center",
+    "date": "2025-07-09T10:08:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Cooling efficiency deteriorated during continuous machining. Filter blockage reduced coolant pressure below safe limits.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 60,
+    "costInr": 6000,
+    "partsUsed": [
+      "CF-220 Coolant Filter"
+    ]
+  },
+  {
+    "_id": "INC-000222",
+    "machineId": "lathe-2",
+    "machineType": "CNC Machining Center",
+    "date": "2026-02-07T01:36:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 19,
+    "costInr": 12000,
+    "partsUsed": [
+      "CF-220 Coolant Filter"
+    ]
+  },
+  {
+    "_id": "INC-000223",
+    "machineId": "lathe-6",
+    "machineType": "Vertical Milling Machine",
+    "date": "2026-02-24T15:42:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Repaired coolant circulation.",
+    "downtimeMinutes": 43,
+    "costInr": 15000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000224",
+    "machineId": "lathe-2",
+    "machineType": "5-Axis CNC",
+    "date": "2024-07-28T07:58:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Operator observed process temperature increasing steadily while ambient temperature remained constant. Coolant pressure dropped significantly. Inspection revealed a clogged coolant filter restricting flow.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 21,
+    "costInr": 6000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000225",
+    "machineId": "lathe-5",
+    "machineType": "Industrial Drill Press",
+    "date": "2024-03-27T10:13:00",
+    "failureMode": "Heat Dissipation Failure",
+    "logText": "Machine temperature exceeded safe operating limits due to restricted coolant circulation. Cleaning the cooling system restored normal operation.",
+    "resolution": "Flushed coolant system.",
+    "downtimeMinutes": 39,
+    "costInr": 15000,
+    "partsUsed": [
+      "Coolant Pump"
+    ]
+  },
+  {
+    "_id": "INC-000226",
+    "machineId": "lathe-3",
+    "machineType": "CNC Machining Center",
+    "date": "2025-11-10T08:38:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 25,
+    "costInr": 15000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000227",
+    "machineId": "lathe-5",
+    "machineType": "CNC Machining Center",
+    "date": "2025-04-20T23:29:00",
+    "failureMode": "Power Failure",
+    "logText": "Unexpected voltage fluctuations caused repeated machine shutdowns. Electrical inspection revealed unstable power delivery to the spindle drive.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 42,
+    "costInr": 6000,
+    "partsUsed": [
+      "Power Cable"
+    ]
+  },
+  {
+    "_id": "INC-000228",
+    "machineId": "lathe-5",
+    "machineType": "CNC Lathe",
+    "date": "2025-12-21T10:02:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Machine operated under excessive mechanical load for an extended period. Bearing temperatures increased rapidly until overload protection activated.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 45,
+    "costInr": 6000,
+    "partsUsed": [
+      "Spindle Bearing"
+    ]
+  },
+  {
+    "_id": "INC-000229",
+    "machineId": "lathe-3",
+    "machineType": "Industrial Drill Press",
+    "date": "2024-09-27T05:36:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Feed rate exceeded recommended operating limits causing abnormal spindle loading.",
+    "resolution": "Installed new bearing assembly.",
+    "downtimeMinutes": 42,
+    "costInr": 10000,
+    "partsUsed": [
+      "Drive Belt"
+    ]
+  },
+  {
+    "_id": "INC-000230",
+    "machineId": "lathe-5",
+    "machineType": "5-Axis CNC",
+    "date": "2024-07-04T07:05:00",
+    "failureMode": "Power Failure",
+    "logText": "Power interruptions occurred intermittently during production. Main supply wiring required replacement.",
+    "resolution": "Replaced faulty contactor.",
+    "downtimeMinutes": 45,
+    "costInr": 10000,
+    "partsUsed": [
+      "Power Supply Unit"
+    ]
+  },
+  {
+    "_id": "INC-000231",
+    "machineId": "lathe-3",
+    "machineType": "CNC Machining Center",
+    "date": "2025-10-05T02:36:00",
+    "failureMode": "Power Failure",
+    "logText": "Unexpected voltage fluctuations caused repeated machine shutdowns. Electrical inspection revealed unstable power delivery to the spindle drive.",
+    "resolution": "Tightened electrical connections.",
+    "downtimeMinutes": 56,
+    "costInr": 15000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000232",
+    "machineId": "lathe-4",
+    "machineType": "5-Axis CNC",
+    "date": "2024-08-14T14:28:00",
+    "failureMode": "Power Failure",
+    "logText": "Power interruptions occurred intermittently during production. Main supply wiring required replacement.",
+    "resolution": "Tightened electrical connections.",
+    "downtimeMinutes": 28,
+    "costInr": 6000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000233",
+    "machineId": "lathe-1",
+    "machineType": "CNC Lathe",
+    "date": "2024-03-26T16:31:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Feed rate exceeded recommended operating limits causing abnormal spindle loading.",
+    "resolution": "Installed new bearing assembly.",
+    "downtimeMinutes": 60,
+    "costInr": 18000,
+    "partsUsed": [
+      "Bearing Assembly"
+    ]
+  },
+  {
+    "_id": "INC-000234",
+    "machineId": "lathe-3",
+    "machineType": "CNC Lathe",
+    "date": "2024-04-07T05:19:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Excessive tool wear detected during routine inspection. Cutting edge had degraded beyond specification leading to increased vibration and rough finish.",
+    "resolution": "Installed new carbide tool.",
+    "downtimeMinutes": 17,
+    "costInr": 18000,
+    "partsUsed": [
+      "Carbide Tool Bit"
+    ]
+  },
+  {
+    "_id": "INC-000235",
+    "machineId": "lathe-2",
+    "machineType": "Industrial Drill Press",
+    "date": "2025-10-24T14:42:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Feed rate exceeded recommended operating limits causing abnormal spindle loading.",
+    "resolution": "Installed new bearing assembly.",
+    "downtimeMinutes": 26,
+    "costInr": 8000,
+    "partsUsed": [
+      "Drive Belt"
+    ]
+  },
+  {
+    "_id": "INC-000236",
+    "machineId": "lathe-3",
+    "machineType": "5-Axis CNC",
+    "date": "2024-12-31T06:20:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Excessive tool wear detected during routine inspection. Cutting edge had degraded beyond specification leading to increased vibration and rough finish.",
+    "resolution": "Installed new carbide tool.",
+    "downtimeMinutes": 29,
+    "costInr": 15000,
+    "partsUsed": [
+      "Tool Insert TNMG160404"
+    ]
+  },
+  {
+    "_id": "INC-000237",
+    "machineId": "lathe-6",
+    "machineType": "Vertical Milling Machine",
+    "date": "2025-03-14T00:21:00",
+    "failureMode": "Power Failure",
+    "logText": "Power interruptions occurred intermittently during production. Main supply wiring required replacement.",
+    "resolution": "Tightened electrical connections.",
+    "downtimeMinutes": 53,
+    "costInr": 15000,
+    "partsUsed": [
+      "Power Cable"
+    ]
+  },
+  {
+    "_id": "INC-000238",
+    "machineId": "lathe-5",
+    "machineType": "5-Axis CNC",
+    "date": "2024-12-10T14:07:00",
+    "failureMode": "Power Failure",
+    "logText": "Unexpected voltage fluctuations caused repeated machine shutdowns. Electrical inspection revealed unstable power delivery to the spindle drive.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 39,
+    "costInr": 10000,
+    "partsUsed": [
+      "Power Cable"
+    ]
+  },
+  {
+    "_id": "INC-000239",
+    "machineId": "lathe-2",
+    "machineType": "Turning Center",
+    "date": "2025-07-13T11:59:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Continuous overload produced excessive vibration and bearing stress.",
+    "resolution": "Adjusted feed rate and spindle alignment.",
+    "downtimeMinutes": 58,
+    "costInr": 6000,
+    "partsUsed": [
+      "Spindle Bearing"
+    ]
+  },
+  {
+    "_id": "INC-000240",
+    "machineId": "lathe-2",
+    "machineType": "Industrial Drill Press",
+    "date": "2025-01-29T20:16:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Machine operated under excessive mechanical load for an extended period. Bearing temperatures increased rapidly until overload protection activated.",
+    "resolution": "Installed new bearing assembly.",
+    "downtimeMinutes": 28,
+    "costInr": 12000,
+    "partsUsed": [
+      "Bearing Assembly"
+    ]
+  },
+  {
+    "_id": "INC-000241",
+    "machineId": "lathe-2",
+    "machineType": "Industrial Drill Press",
+    "date": "2025-04-13T06:09:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Tool life exceeded recommended threshold. Cutting forces increased significantly until tool replacement was performed.",
+    "resolution": "Installed new carbide tool.",
+    "downtimeMinutes": 46,
+    "costInr": 18000,
+    "partsUsed": [
+      "Carbide Tool Bit"
+    ]
+  },
+  {
+    "_id": "INC-000242",
+    "machineId": "lathe-6",
+    "machineType": "Industrial Drill Press",
+    "date": "2025-08-16T17:13:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Continuous overload produced excessive vibration and bearing stress.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 59,
+    "costInr": 18000,
+    "partsUsed": [
+      "Bearing Assembly"
+    ]
+  },
+  {
+    "_id": "INC-000243",
+    "machineId": "lathe-4",
+    "machineType": "CNC Lathe",
+    "date": "2026-01-13T22:27:00",
+    "failureMode": "Power Failure",
+    "logText": "Power interruptions occurred intermittently during production. Main supply wiring required replacement.",
+    "resolution": "Replaced faulty contactor.",
+    "downtimeMinutes": 32,
+    "costInr": 8000,
+    "partsUsed": [
+      "Power Cable"
+    ]
+  },
+  {
+    "_id": "INC-000244",
+    "machineId": "lathe-4",
+    "machineType": "CNC Machining Center",
+    "date": "2025-12-09T13:55:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Tightened electrical connections.",
+    "downtimeMinutes": 53,
+    "costInr": 10000,
+    "partsUsed": [
+      "Power Cable"
+    ]
+  },
+  {
+    "_id": "INC-000245",
+    "machineId": "lathe-5",
+    "machineType": "CNC Machining Center",
+    "date": "2024-05-26T12:45:00",
+    "failureMode": "Power Failure",
+    "logText": "Power interruptions occurred intermittently during production. Main supply wiring required replacement.",
+    "resolution": "Replaced faulty contactor.",
+    "downtimeMinutes": 15,
+    "costInr": 8000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000246",
+    "machineId": "lathe-2",
+    "machineType": "Industrial Drill Press",
+    "date": "2025-05-04T06:09:00",
+    "failureMode": "Power Failure",
+    "logText": "Unexpected voltage fluctuations caused repeated machine shutdowns. Electrical inspection revealed unstable power delivery to the spindle drive.",
+    "resolution": "Tightened electrical connections.",
+    "downtimeMinutes": 19,
+    "costInr": 8000,
+    "partsUsed": [
+      "Power Supply Unit"
+    ]
+  },
+  {
+    "_id": "INC-000247",
+    "machineId": "lathe-3",
+    "machineType": "CNC Lathe",
+    "date": "2025-12-05T19:18:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Continuous overload produced excessive vibration and bearing stress.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 18,
+    "costInr": 10000,
+    "partsUsed": [
+      "Drive Belt"
+    ]
+  },
+  {
+    "_id": "INC-000248",
+    "machineId": "lathe-5",
+    "machineType": "Turning Center",
+    "date": "2024-10-10T15:35:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Operator reported poor surface finish during production. Inspection showed tool wear had exceeded acceptable limits causing chatter and dimensional inaccuracies. Tool replacement restored machining quality.",
+    "resolution": "Installed new carbide tool.",
+    "downtimeMinutes": 51,
+    "costInr": 10000,
+    "partsUsed": [
+      "Tool Insert TNMG160404"
+    ]
+  },
+  {
+    "_id": "INC-000249",
+    "machineId": "lathe-1",
+    "machineType": "5-Axis CNC",
+    "date": "2025-10-10T01:34:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Excessive tool wear detected during routine inspection. Cutting edge had degraded beyond specification leading to increased vibration and rough finish.",
+    "resolution": "Replaced worn cutting insert.",
+    "downtimeMinutes": 47,
+    "costInr": 18000,
+    "partsUsed": [
+      "Carbide Tool Bit"
+    ]
+  },
+  {
+    "_id": "INC-000250",
+    "machineId": "lathe-1",
+    "machineType": "CNC Lathe",
+    "date": "2025-07-14T23:19:00",
+    "failureMode": "Power Failure",
+    "logText": "Power interruptions occurred intermittently during production. Main supply wiring required replacement.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 43,
+    "costInr": 12000,
+    "partsUsed": [
+      "Power Supply Unit"
+    ]
+  },
+  {
+    "_id": "INC-000251",
+    "machineId": "lathe-3",
+    "machineType": "CNC Lathe",
+    "date": "2025-07-17T15:51:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Continuous overload produced excessive vibration and bearing stress.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 19,
+    "costInr": 6000,
+    "partsUsed": [
+      "Bearing Assembly"
+    ]
+  },
+  {
+    "_id": "INC-000252",
+    "machineId": "lathe-2",
+    "machineType": "Industrial Drill Press",
+    "date": "2024-12-19T21:38:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Continuous overload produced excessive vibration and bearing stress.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 47,
+    "costInr": 18000,
+    "partsUsed": [
+      "Spindle Bearing"
+    ]
+  },
+  {
+    "_id": "INC-000253",
+    "machineId": "lathe-3",
+    "machineType": "Turning Center",
+    "date": "2025-03-12T17:30:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Machine operated under excessive mechanical load for an extended period. Bearing temperatures increased rapidly until overload protection activated.",
+    "resolution": "Adjusted feed rate and spindle alignment.",
+    "downtimeMinutes": 52,
+    "costInr": 15000,
+    "partsUsed": [
+      "Bearing Assembly"
+    ]
+  },
+  {
+    "_id": "INC-000254",
+    "machineId": "lathe-4",
+    "machineType": "CNC Lathe",
+    "date": "2025-04-14T07:40:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Operator reported poor surface finish during production. Inspection showed tool wear had exceeded acceptable limits causing chatter and dimensional inaccuracies. Tool replacement restored machining quality.",
+    "resolution": "Replaced worn cutting insert.",
+    "downtimeMinutes": 49,
+    "costInr": 18000,
+    "partsUsed": [
+      "Cutting Insert CNMG120408"
+    ]
+  },
+  {
+    "_id": "INC-000255",
+    "machineId": "lathe-1",
+    "machineType": "Industrial Drill Press",
+    "date": "2025-12-24T08:13:00",
+    "failureMode": "Power Failure",
+    "logText": "Power interruptions occurred intermittently during production. Main supply wiring required replacement.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 59,
+    "costInr": 12000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000256",
+    "machineId": "lathe-5",
+    "machineType": "CNC Machining Center",
+    "date": "2024-11-22T15:52:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Replaced faulty contactor.",
+    "downtimeMinutes": 55,
+    "costInr": 15000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000257",
+    "machineId": "lathe-5",
+    "machineType": "Industrial Drill Press",
+    "date": "2026-04-16T00:18:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Machine operated under excessive mechanical load for an extended period. Bearing temperatures increased rapidly until overload protection activated.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 56,
+    "costInr": 8000,
+    "partsUsed": [
+      "Bearing Assembly"
+    ]
+  },
+  {
+    "_id": "INC-000258",
+    "machineId": "lathe-2",
+    "machineType": "Industrial Drill Press",
+    "date": "2025-03-27T08:04:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Tool life exceeded recommended threshold. Cutting forces increased significantly until tool replacement was performed.",
+    "resolution": "Replaced worn cutting insert.",
+    "downtimeMinutes": 40,
+    "costInr": 6000,
+    "partsUsed": [
+      "Cutting Insert CNMG120408"
+    ]
+  },
+  {
+    "_id": "INC-000259",
+    "machineId": "lathe-5",
+    "machineType": "Turning Center",
+    "date": "2025-09-10T22:03:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Operator reported poor surface finish during production. Inspection showed tool wear had exceeded acceptable limits causing chatter and dimensional inaccuracies. Tool replacement restored machining quality.",
+    "resolution": "Installed new carbide tool.",
+    "downtimeMinutes": 34,
+    "costInr": 6000,
+    "partsUsed": [
+      "Carbide Tool Bit"
+    ]
+  },
+  {
+    "_id": "INC-000260",
+    "machineId": "lathe-5",
+    "machineType": "Industrial Drill Press",
+    "date": "2024-07-07T07:22:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Operator reported poor surface finish during production. Inspection showed tool wear had exceeded acceptable limits causing chatter and dimensional inaccuracies. Tool replacement restored machining quality.",
+    "resolution": "Changed tool holder and insert.",
+    "downtimeMinutes": 58,
+    "costInr": 12000,
+    "partsUsed": [
+      "Carbide Tool Bit"
+    ]
+  },
+  {
+    "_id": "INC-000261",
+    "machineId": "lathe-6",
+    "machineType": "Vertical Milling Machine",
+    "date": "2024-01-10T13:35:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Machine operated under excessive mechanical load for an extended period. Bearing temperatures increased rapidly until overload protection activated.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 56,
+    "costInr": 15000,
+    "partsUsed": [
+      "Drive Belt"
+    ]
+  },
+  {
+    "_id": "INC-000262",
+    "machineId": "lathe-5",
+    "machineType": "CNC Machining Center",
+    "date": "2024-12-13T03:39:00",
+    "failureMode": "Power Failure",
+    "logText": "Unexpected voltage fluctuations caused repeated machine shutdowns. Electrical inspection revealed unstable power delivery to the spindle drive.",
+    "resolution": "Tightened electrical connections.",
+    "downtimeMinutes": 25,
+    "costInr": 8000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000263",
+    "machineId": "lathe-1",
+    "machineType": "5-Axis CNC",
+    "date": "2025-11-25T14:44:00",
+    "failureMode": "Power Failure",
+    "logText": "Unexpected voltage fluctuations caused repeated machine shutdowns. Electrical inspection revealed unstable power delivery to the spindle drive.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 46,
+    "costInr": 10000,
+    "partsUsed": [
+      "Power Cable"
+    ]
+  },
+  {
+    "_id": "INC-000264",
+    "machineId": "lathe-2",
+    "machineType": "Industrial Drill Press",
+    "date": "2024-10-25T09:00:00",
+    "failureMode": "Power Failure",
+    "logText": "Unexpected voltage fluctuations caused repeated machine shutdowns. Electrical inspection revealed unstable power delivery to the spindle drive.",
+    "resolution": "Tightened electrical connections.",
+    "downtimeMinutes": 32,
+    "costInr": 8000,
+    "partsUsed": [
+      "Power Cable"
+    ]
+  },
+  {
+    "_id": "INC-000265",
+    "machineId": "lathe-3",
+    "machineType": "CNC Machining Center",
+    "date": "2024-09-19T01:06:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Continuous overload produced excessive vibration and bearing stress.",
+    "resolution": "Installed new bearing assembly.",
+    "downtimeMinutes": 15,
+    "costInr": 18000,
+    "partsUsed": [
+      "Drive Belt"
+    ]
+  },
+  {
+    "_id": "INC-000266",
+    "machineId": "lathe-1",
+    "machineType": "CNC Machining Center",
+    "date": "2025-10-15T23:27:00",
+    "failureMode": "Power Failure",
+    "logText": "Power interruptions occurred intermittently during production. Main supply wiring required replacement.",
+    "resolution": "Tightened electrical connections.",
+    "downtimeMinutes": 21,
+    "costInr": 18000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000267",
+    "machineId": "lathe-4",
+    "machineType": "CNC Lathe",
+    "date": "2026-02-28T22:48:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Operator reported poor surface finish during production. Inspection showed tool wear had exceeded acceptable limits causing chatter and dimensional inaccuracies. Tool replacement restored machining quality.",
+    "resolution": "Replaced worn cutting insert.",
+    "downtimeMinutes": 54,
+    "costInr": 6000,
+    "partsUsed": [
+      "Cutting Insert CNMG120408"
+    ]
+  },
+  {
+    "_id": "INC-000268",
+    "machineId": "lathe-4",
+    "machineType": "Industrial Drill Press",
+    "date": "2025-12-17T06:51:00",
+    "failureMode": "Power Failure",
+    "logText": "Power interruptions occurred intermittently during production. Main supply wiring required replacement.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 49,
+    "costInr": 18000,
+    "partsUsed": [
+      "Power Supply Unit"
+    ]
+  },
+  {
+    "_id": "INC-000269",
+    "machineId": "lathe-1",
+    "machineType": "Vertical Milling Machine",
+    "date": "2026-04-07T08:33:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Feed rate exceeded recommended operating limits causing abnormal spindle loading.",
+    "resolution": "Installed new bearing assembly.",
+    "downtimeMinutes": 39,
+    "costInr": 18000,
+    "partsUsed": [
+      "Spindle Bearing"
+    ]
+  },
+  {
+    "_id": "INC-000270",
+    "machineId": "lathe-4",
+    "machineType": "Turning Center",
+    "date": "2026-03-07T18:01:00",
+    "failureMode": "Power Failure",
+    "logText": "Unexpected voltage fluctuations caused repeated machine shutdowns. Electrical inspection revealed unstable power delivery to the spindle drive.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 28,
+    "costInr": 8000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000271",
+    "machineId": "lathe-5",
+    "machineType": "5-Axis CNC",
+    "date": "2025-06-29T23:18:00",
+    "failureMode": "Power Failure",
+    "logText": "Unexpected voltage fluctuations caused repeated machine shutdowns. Electrical inspection revealed unstable power delivery to the spindle drive.",
+    "resolution": "Tightened electrical connections.",
+    "downtimeMinutes": 37,
+    "costInr": 8000,
+    "partsUsed": [
+      "Power Cable"
+    ]
+  },
+  {
+    "_id": "INC-000272",
+    "machineId": "lathe-5",
+    "machineType": "Turning Center",
+    "date": "2024-12-07T10:51:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 24,
+    "costInr": 18000,
+    "partsUsed": [
+      "Power Cable"
+    ]
+  },
+  {
+    "_id": "INC-000273",
+    "machineId": "lathe-6",
+    "machineType": "Vertical Milling Machine",
+    "date": "2024-12-11T17:10:00",
+    "failureMode": "Power Failure",
+    "logText": "Unexpected voltage fluctuations caused repeated machine shutdowns. Electrical inspection revealed unstable power delivery to the spindle drive.",
+    "resolution": "Tightened electrical connections.",
+    "downtimeMinutes": 46,
+    "costInr": 15000,
+    "partsUsed": [
+      "Power Cable"
+    ]
+  },
+  {
+    "_id": "INC-000274",
+    "machineId": "lathe-1",
+    "machineType": "Industrial Drill Press",
+    "date": "2024-08-06T08:20:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Tool life exceeded recommended threshold. Cutting forces increased significantly until tool replacement was performed.",
+    "resolution": "Changed tool holder and insert.",
+    "downtimeMinutes": 24,
+    "costInr": 18000,
+    "partsUsed": [
+      "Cutting Insert CNMG120408"
+    ]
+  },
+  {
+    "_id": "INC-000275",
+    "machineId": "lathe-2",
+    "machineType": "CNC Machining Center",
+    "date": "2025-07-25T19:04:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Continuous overload produced excessive vibration and bearing stress.",
+    "resolution": "Adjusted feed rate and spindle alignment.",
+    "downtimeMinutes": 50,
+    "costInr": 12000,
+    "partsUsed": [
+      "Spindle Bearing"
+    ]
+  },
+  {
+    "_id": "INC-000276",
+    "machineId": "lathe-4",
+    "machineType": "Vertical Milling Machine",
+    "date": "2024-12-18T01:39:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Replaced faulty contactor.",
+    "downtimeMinutes": 49,
+    "costInr": 8000,
+    "partsUsed": [
+      "Power Supply Unit"
+    ]
+  },
+  {
+    "_id": "INC-000277",
+    "machineId": "lathe-2",
+    "machineType": "CNC Lathe",
+    "date": "2024-01-26T02:39:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Operator reported poor surface finish during production. Inspection showed tool wear had exceeded acceptable limits causing chatter and dimensional inaccuracies. Tool replacement restored machining quality.",
+    "resolution": "Replaced worn cutting insert.",
+    "downtimeMinutes": 47,
+    "costInr": 8000,
+    "partsUsed": [
+      "Carbide Tool Bit"
+    ]
+  },
+  {
+    "_id": "INC-000278",
+    "machineId": "lathe-2",
+    "machineType": "Turning Center",
+    "date": "2025-04-10T01:57:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Feed rate exceeded recommended operating limits causing abnormal spindle loading.",
+    "resolution": "Adjusted feed rate and spindle alignment.",
+    "downtimeMinutes": 21,
+    "costInr": 12000,
+    "partsUsed": [
+      "Spindle Bearing"
+    ]
+  },
+  {
+    "_id": "INC-000279",
+    "machineId": "lathe-3",
+    "machineType": "Turning Center",
+    "date": "2024-06-20T03:50:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Tool life exceeded recommended threshold. Cutting forces increased significantly until tool replacement was performed.",
+    "resolution": "Changed tool holder and insert.",
+    "downtimeMinutes": 33,
+    "costInr": 18000,
+    "partsUsed": [
+      "Carbide Tool Bit"
+    ]
+  },
+  {
+    "_id": "INC-000280",
+    "machineId": "lathe-3",
+    "machineType": "CNC Lathe",
+    "date": "2024-11-07T16:43:00",
+    "failureMode": "Power Failure",
+    "logText": "Power interruptions occurred intermittently during production. Main supply wiring required replacement.",
+    "resolution": "Tightened electrical connections.",
+    "downtimeMinutes": 23,
+    "costInr": 8000,
+    "partsUsed": [
+      "Power Supply Unit"
+    ]
+  },
+  {
+    "_id": "INC-000281",
+    "machineId": "lathe-1",
+    "machineType": "5-Axis CNC",
+    "date": "2025-08-27T02:27:00",
+    "failureMode": "Power Failure",
+    "logText": "Power interruptions occurred intermittently during production. Main supply wiring required replacement.",
+    "resolution": "Replaced faulty contactor.",
+    "downtimeMinutes": 22,
+    "costInr": 10000,
+    "partsUsed": [
+      "Power Cable"
+    ]
+  },
+  {
+    "_id": "INC-000282",
+    "machineId": "lathe-6",
+    "machineType": "CNC Machining Center",
+    "date": "2025-02-23T22:44:00",
+    "failureMode": "Power Failure",
+    "logText": "Power interruptions occurred intermittently during production. Main supply wiring required replacement.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 26,
+    "costInr": 6000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000283",
+    "machineId": "lathe-6",
+    "machineType": "Turning Center",
+    "date": "2026-04-07T08:24:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Machine operated under excessive mechanical load for an extended period. Bearing temperatures increased rapidly until overload protection activated.",
+    "resolution": "Installed new bearing assembly.",
+    "downtimeMinutes": 57,
+    "costInr": 6000,
+    "partsUsed": [
+      "Bearing Assembly"
+    ]
+  },
+  {
+    "_id": "INC-000284",
+    "machineId": "lathe-3",
+    "machineType": "CNC Lathe",
+    "date": "2026-02-13T09:08:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Continuous overload produced excessive vibration and bearing stress.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 36,
+    "costInr": 6000,
+    "partsUsed": [
+      "Bearing Assembly"
+    ]
+  },
+  {
+    "_id": "INC-000285",
+    "machineId": "lathe-5",
+    "machineType": "Vertical Milling Machine",
+    "date": "2025-02-25T05:57:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Feed rate exceeded recommended operating limits causing abnormal spindle loading.",
+    "resolution": "Installed new bearing assembly.",
+    "downtimeMinutes": 22,
+    "costInr": 8000,
+    "partsUsed": [
+      "Drive Belt"
+    ]
+  },
+  {
+    "_id": "INC-000286",
+    "machineId": "lathe-2",
+    "machineType": "5-Axis CNC",
+    "date": "2025-09-08T08:28:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Tool life exceeded recommended threshold. Cutting forces increased significantly until tool replacement was performed.",
+    "resolution": "Installed new carbide tool.",
+    "downtimeMinutes": 21,
+    "costInr": 8000,
+    "partsUsed": [
+      "Carbide Tool Bit"
+    ]
+  },
+  {
+    "_id": "INC-000287",
+    "machineId": "lathe-2",
+    "machineType": "CNC Machining Center",
+    "date": "2024-09-30T10:27:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Machine operated under excessive mechanical load for an extended period. Bearing temperatures increased rapidly until overload protection activated.",
+    "resolution": "Installed new bearing assembly.",
+    "downtimeMinutes": 24,
+    "costInr": 10000,
+    "partsUsed": [
+      "Spindle Bearing"
+    ]
+  },
+  {
+    "_id": "INC-000288",
+    "machineId": "lathe-1",
+    "machineType": "Vertical Milling Machine",
+    "date": "2025-06-18T09:13:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Feed rate exceeded recommended operating limits causing abnormal spindle loading.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 50,
+    "costInr": 12000,
+    "partsUsed": [
+      "Drive Belt"
+    ]
+  },
+  {
+    "_id": "INC-000289",
+    "machineId": "lathe-6",
+    "machineType": "CNC Lathe",
+    "date": "2024-10-29T16:54:00",
+    "failureMode": "Power Failure",
+    "logText": "Unexpected voltage fluctuations caused repeated machine shutdowns. Electrical inspection revealed unstable power delivery to the spindle drive.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 53,
+    "costInr": 10000,
+    "partsUsed": [
+      "Power Supply Unit"
+    ]
+  },
+  {
+    "_id": "INC-000290",
+    "machineId": "lathe-3",
+    "machineType": "CNC Lathe",
+    "date": "2024-07-28T15:07:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Tool life exceeded recommended threshold. Cutting forces increased significantly until tool replacement was performed.",
+    "resolution": "Installed new carbide tool.",
+    "downtimeMinutes": 44,
+    "costInr": 6000,
+    "partsUsed": [
+      "Cutting Insert CNMG120408"
+    ]
+  },
+  {
+    "_id": "INC-000291",
+    "machineId": "lathe-6",
+    "machineType": "CNC Machining Center",
+    "date": "2024-03-17T08:35:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Tightened electrical connections.",
+    "downtimeMinutes": 30,
+    "costInr": 6000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000292",
+    "machineId": "lathe-5",
+    "machineType": "Turning Center",
+    "date": "2025-04-22T11:06:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Machine operated under excessive mechanical load for an extended period. Bearing temperatures increased rapidly until overload protection activated.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 26,
+    "costInr": 8000,
+    "partsUsed": [
+      "Spindle Bearing"
+    ]
+  },
+  {
+    "_id": "INC-000293",
+    "machineId": "lathe-5",
+    "machineType": "CNC Machining Center",
+    "date": "2024-08-30T21:31:00",
+    "failureMode": "Power Failure",
+    "logText": "Power interruptions occurred intermittently during production. Main supply wiring required replacement.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 58,
+    "costInr": 15000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000294",
+    "machineId": "lathe-5",
+    "machineType": "5-Axis CNC",
+    "date": "2024-12-19T05:43:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Feed rate exceeded recommended operating limits causing abnormal spindle loading.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 17,
+    "costInr": 10000,
+    "partsUsed": [
+      "Drive Belt"
+    ]
+  },
+  {
+    "_id": "INC-000295",
+    "machineId": "lathe-6",
+    "machineType": "CNC Lathe",
+    "date": "2025-09-24T12:21:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Excessive tool wear detected during routine inspection. Cutting edge had degraded beyond specification leading to increased vibration and rough finish.",
+    "resolution": "Changed tool holder and insert.",
+    "downtimeMinutes": 17,
+    "costInr": 18000,
+    "partsUsed": [
+      "Carbide Tool Bit"
+    ]
+  },
+  {
+    "_id": "INC-000296",
+    "machineId": "lathe-1",
+    "machineType": "Vertical Milling Machine",
+    "date": "2025-07-11T03:16:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Feed rate exceeded recommended operating limits causing abnormal spindle loading.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 37,
+    "costInr": 10000,
+    "partsUsed": [
+      "Drive Belt"
+    ]
+  },
+  {
+    "_id": "INC-000297",
+    "machineId": "lathe-4",
+    "machineType": "Turning Center",
+    "date": "2025-04-11T21:12:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Continuous overload produced excessive vibration and bearing stress.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 60,
+    "costInr": 18000,
+    "partsUsed": [
+      "Spindle Bearing"
+    ]
+  },
+  {
+    "_id": "INC-000298",
+    "machineId": "lathe-6",
+    "machineType": "Vertical Milling Machine",
+    "date": "2025-03-14T15:37:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Excessive tool wear detected during routine inspection. Cutting edge had degraded beyond specification leading to increased vibration and rough finish.",
+    "resolution": "Changed tool holder and insert.",
+    "downtimeMinutes": 58,
+    "costInr": 6000,
+    "partsUsed": [
+      "Tool Insert TNMG160404"
+    ]
+  },
+  {
+    "_id": "INC-000299",
+    "machineId": "lathe-5",
+    "machineType": "5-Axis CNC",
+    "date": "2025-02-21T06:11:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Replaced faulty contactor.",
+    "downtimeMinutes": 53,
+    "costInr": 6000,
+    "partsUsed": [
+      "Power Supply Unit"
+    ]
+  },
+  {
+    "_id": "INC-000300",
+    "machineId": "lathe-2",
+    "machineType": "5-Axis CNC",
+    "date": "2025-12-27T19:35:00",
+    "failureMode": "Power Failure",
+    "logText": "Unexpected voltage fluctuations caused repeated machine shutdowns. Electrical inspection revealed unstable power delivery to the spindle drive.",
+    "resolution": "Tightened electrical connections.",
+    "downtimeMinutes": 43,
+    "costInr": 12000,
+    "partsUsed": [
+      "Power Supply Unit"
+    ]
+  },
+  {
+    "_id": "INC-000301",
+    "machineId": "lathe-4",
+    "machineType": "Industrial Drill Press",
+    "date": "2025-06-20T05:57:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Tool life exceeded recommended threshold. Cutting forces increased significantly until tool replacement was performed.",
+    "resolution": "Installed new carbide tool.",
+    "downtimeMinutes": 31,
+    "costInr": 10000,
+    "partsUsed": [
+      "Cutting Insert CNMG120408"
+    ]
+  },
+  {
+    "_id": "INC-000302",
+    "machineId": "lathe-4",
+    "machineType": "Turning Center",
+    "date": "2024-06-14T06:43:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Tightened electrical connections.",
+    "downtimeMinutes": 34,
+    "costInr": 12000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000303",
+    "machineId": "lathe-6",
+    "machineType": "CNC Lathe",
+    "date": "2024-07-20T00:00:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Machine operated under excessive mechanical load for an extended period. Bearing temperatures increased rapidly until overload protection activated.",
+    "resolution": "Installed new bearing assembly.",
+    "downtimeMinutes": 57,
+    "costInr": 8000,
+    "partsUsed": [
+      "Drive Belt"
+    ]
+  },
+  {
+    "_id": "INC-000304",
+    "machineId": "lathe-2",
+    "machineType": "Turning Center",
+    "date": "2025-03-17T12:53:00",
+    "failureMode": "Power Failure",
+    "logText": "Unexpected voltage fluctuations caused repeated machine shutdowns. Electrical inspection revealed unstable power delivery to the spindle drive.",
+    "resolution": "Replaced faulty contactor.",
+    "downtimeMinutes": 18,
+    "costInr": 6000,
+    "partsUsed": [
+      "Power Supply Unit"
+    ]
+  },
+  {
+    "_id": "INC-000305",
+    "machineId": "lathe-1",
+    "machineType": "CNC Machining Center",
+    "date": "2024-09-29T11:08:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Continuous overload produced excessive vibration and bearing stress.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 44,
+    "costInr": 12000,
+    "partsUsed": [
+      "Drive Belt"
+    ]
+  },
+  {
+    "_id": "INC-000306",
+    "machineId": "lathe-3",
+    "machineType": "CNC Lathe",
+    "date": "2025-09-27T03:38:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Tool life exceeded recommended threshold. Cutting forces increased significantly until tool replacement was performed.",
+    "resolution": "Replaced worn cutting insert.",
+    "downtimeMinutes": 29,
+    "costInr": 15000,
+    "partsUsed": [
+      "Cutting Insert CNMG120408"
+    ]
+  },
+  {
+    "_id": "INC-000307",
+    "machineId": "lathe-5",
+    "machineType": "Industrial Drill Press",
+    "date": "2024-08-24T12:15:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Tool life exceeded recommended threshold. Cutting forces increased significantly until tool replacement was performed.",
+    "resolution": "Replaced worn cutting insert.",
+    "downtimeMinutes": 59,
+    "costInr": 18000,
+    "partsUsed": [
+      "Carbide Tool Bit"
+    ]
+  },
+  {
+    "_id": "INC-000308",
+    "machineId": "lathe-1",
+    "machineType": "CNC Machining Center",
+    "date": "2025-01-05T17:35:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Operator reported poor surface finish during production. Inspection showed tool wear had exceeded acceptable limits causing chatter and dimensional inaccuracies. Tool replacement restored machining quality.",
+    "resolution": "Changed tool holder and insert.",
+    "downtimeMinutes": 45,
+    "costInr": 10000,
+    "partsUsed": [
+      "Cutting Insert CNMG120408"
+    ]
+  },
+  {
+    "_id": "INC-000309",
+    "machineId": "lathe-1",
+    "machineType": "CNC Lathe",
+    "date": "2025-09-01T05:06:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 24,
+    "costInr": 18000,
+    "partsUsed": [
+      "Power Cable"
+    ]
+  },
+  {
+    "_id": "INC-000310",
+    "machineId": "lathe-3",
+    "machineType": "Turning Center",
+    "date": "2025-12-27T00:45:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Feed rate exceeded recommended operating limits causing abnormal spindle loading.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 26,
+    "costInr": 6000,
+    "partsUsed": [
+      "Bearing Assembly"
+    ]
+  },
+  {
+    "_id": "INC-000311",
+    "machineId": "lathe-4",
+    "machineType": "Vertical Milling Machine",
+    "date": "2025-10-16T19:26:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Continuous overload produced excessive vibration and bearing stress.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 25,
+    "costInr": 6000,
+    "partsUsed": [
+      "Drive Belt"
+    ]
+  },
+  {
+    "_id": "INC-000312",
+    "machineId": "lathe-2",
+    "machineType": "Turning Center",
+    "date": "2026-03-07T04:57:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Operator reported poor surface finish during production. Inspection showed tool wear had exceeded acceptable limits causing chatter and dimensional inaccuracies. Tool replacement restored machining quality.",
+    "resolution": "Installed new carbide tool.",
+    "downtimeMinutes": 55,
+    "costInr": 10000,
+    "partsUsed": [
+      "Carbide Tool Bit"
+    ]
+  },
+  {
+    "_id": "INC-000313",
+    "machineId": "lathe-5",
+    "machineType": "5-Axis CNC",
+    "date": "2026-04-30T18:55:00",
+    "failureMode": "Power Failure",
+    "logText": "Power interruptions occurred intermittently during production. Main supply wiring required replacement.",
+    "resolution": "Replaced faulty contactor.",
+    "downtimeMinutes": 19,
+    "costInr": 12000,
+    "partsUsed": [
+      "Power Cable"
+    ]
+  },
+  {
+    "_id": "INC-000314",
+    "machineId": "lathe-2",
+    "machineType": "5-Axis CNC",
+    "date": "2026-03-31T01:37:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Excessive tool wear detected during routine inspection. Cutting edge had degraded beyond specification leading to increased vibration and rough finish.",
+    "resolution": "Installed new carbide tool.",
+    "downtimeMinutes": 28,
+    "costInr": 12000,
+    "partsUsed": [
+      "Cutting Insert CNMG120408"
+    ]
+  },
+  {
+    "_id": "INC-000315",
+    "machineId": "lathe-2",
+    "machineType": "Turning Center",
+    "date": "2024-06-01T03:50:00",
+    "failureMode": "Power Failure",
+    "logText": "Power interruptions occurred intermittently during production. Main supply wiring required replacement.",
+    "resolution": "Replaced faulty contactor.",
+    "downtimeMinutes": 50,
+    "costInr": 8000,
+    "partsUsed": [
+      "Power Cable"
+    ]
+  },
+  {
+    "_id": "INC-000316",
+    "machineId": "lathe-4",
+    "machineType": "5-Axis CNC",
+    "date": "2025-11-14T12:54:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Continuous overload produced excessive vibration and bearing stress.",
+    "resolution": "Installed new bearing assembly.",
+    "downtimeMinutes": 56,
+    "costInr": 8000,
+    "partsUsed": [
+      "Bearing Assembly"
+    ]
+  },
+  {
+    "_id": "INC-000317",
+    "machineId": "lathe-6",
+    "machineType": "5-Axis CNC",
+    "date": "2026-04-01T20:48:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Feed rate exceeded recommended operating limits causing abnormal spindle loading.",
+    "resolution": "Adjusted feed rate and spindle alignment.",
+    "downtimeMinutes": 47,
+    "costInr": 15000,
+    "partsUsed": [
+      "Bearing Assembly"
+    ]
+  },
+  {
+    "_id": "INC-000318",
+    "machineId": "lathe-6",
+    "machineType": "5-Axis CNC",
+    "date": "2024-05-13T14:48:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Excessive tool wear detected during routine inspection. Cutting edge had degraded beyond specification leading to increased vibration and rough finish.",
+    "resolution": "Installed new carbide tool.",
+    "downtimeMinutes": 37,
+    "costInr": 10000,
+    "partsUsed": [
+      "Tool Insert TNMG160404"
+    ]
+  },
+  {
+    "_id": "INC-000319",
+    "machineId": "lathe-5",
+    "machineType": "Industrial Drill Press",
+    "date": "2024-07-06T12:40:00",
+    "failureMode": "Power Failure",
+    "logText": "Voltage instability triggered emergency shutdown protection. Electrical maintenance restored stable operation.",
+    "resolution": "Tightened electrical connections.",
+    "downtimeMinutes": 59,
+    "costInr": 6000,
+    "partsUsed": [
+      "Power Cable"
+    ]
+  },
+  {
+    "_id": "INC-000320",
+    "machineId": "lathe-6",
+    "machineType": "CNC Lathe",
+    "date": "2024-04-14T14:37:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Machine operated under excessive mechanical load for an extended period. Bearing temperatures increased rapidly until overload protection activated.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 31,
+    "costInr": 18000,
+    "partsUsed": [
+      "Bearing Assembly"
+    ]
+  },
+  {
+    "_id": "INC-000321",
+    "machineId": "lathe-6",
+    "machineType": "CNC Lathe",
+    "date": "2025-08-13T19:19:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Continuous overload produced excessive vibration and bearing stress.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 24,
+    "costInr": 6000,
+    "partsUsed": [
+      "Drive Belt"
+    ]
+  },
+  {
+    "_id": "INC-000322",
+    "machineId": "lathe-4",
+    "machineType": "Vertical Milling Machine",
+    "date": "2024-06-03T18:56:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Feed rate exceeded recommended operating limits causing abnormal spindle loading.",
+    "resolution": "Adjusted feed rate and spindle alignment.",
+    "downtimeMinutes": 35,
+    "costInr": 8000,
+    "partsUsed": [
+      "Drive Belt"
+    ]
+  },
+  {
+    "_id": "INC-000323",
+    "machineId": "lathe-1",
+    "machineType": "Vertical Milling Machine",
+    "date": "2026-01-10T11:05:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Machine operated under excessive mechanical load for an extended period. Bearing temperatures increased rapidly until overload protection activated.",
+    "resolution": "Installed new bearing assembly.",
+    "downtimeMinutes": 58,
+    "costInr": 15000,
+    "partsUsed": [
+      "Spindle Bearing"
+    ]
+  },
+  {
+    "_id": "INC-000324",
+    "machineId": "lathe-2",
+    "machineType": "Industrial Drill Press",
+    "date": "2024-08-29T01:46:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Feed rate exceeded recommended operating limits causing abnormal spindle loading.",
+    "resolution": "Installed new bearing assembly.",
+    "downtimeMinutes": 50,
+    "costInr": 6000,
+    "partsUsed": [
+      "Spindle Bearing"
+    ]
+  },
+  {
+    "_id": "INC-000325",
+    "machineId": "lathe-6",
+    "machineType": "Vertical Milling Machine",
+    "date": "2024-10-21T09:00:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Continuous overload produced excessive vibration and bearing stress.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 42,
+    "costInr": 12000,
+    "partsUsed": [
+      "Drive Belt"
+    ]
+  },
+  {
+    "_id": "INC-000326",
+    "machineId": "lathe-5",
+    "machineType": "CNC Lathe",
+    "date": "2025-04-03T10:12:00",
+    "failureMode": "Tool Wear Failure",
+    "logText": "Tool life exceeded recommended threshold. Cutting forces increased significantly until tool replacement was performed.",
+    "resolution": "Installed new carbide tool.",
+    "downtimeMinutes": 19,
+    "costInr": 10000,
+    "partsUsed": [
+      "Tool Insert TNMG160404"
+    ]
+  },
+  {
+    "_id": "INC-000327",
+    "machineId": "lathe-1",
+    "machineType": "Industrial Drill Press",
+    "date": "2025-06-03T17:22:00",
+    "failureMode": "Power Failure",
+    "logText": "Unexpected voltage fluctuations caused repeated machine shutdowns. Electrical inspection revealed unstable power delivery to the spindle drive.",
+    "resolution": "Replaced damaged power supply.",
+    "downtimeMinutes": 47,
+    "costInr": 8000,
+    "partsUsed": [
+      "Main Contactor"
+    ]
+  },
+  {
+    "_id": "INC-000328",
+    "machineId": "lathe-4",
+    "machineType": "CNC Machining Center",
+    "date": "2024-03-17T00:36:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Machine operated under excessive mechanical load for an extended period. Bearing temperatures increased rapidly until overload protection activated.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 29,
+    "costInr": 6000,
+    "partsUsed": [
+      "Spindle Bearing"
+    ]
+  },
+  {
+    "_id": "INC-000329",
+    "machineId": "lathe-4",
+    "machineType": "CNC Machining Center",
+    "date": "2025-09-20T17:10:00",
+    "failureMode": "Overstrain Failure",
+    "logText": "Machine operated under excessive mechanical load for an extended period. Bearing temperatures increased rapidly until overload protection activated.",
+    "resolution": "Reduced cutting load and replaced worn bearings.",
+    "downtimeMinutes": 25,
+    "costInr": 10000,
+    "partsUsed": [
+      "Bearing Assembly"
+    ]
+  },
+  {
+    "_id": "INC-000330",
+    "machineId": "lathe-1",
+    "machineType": "CNC Lathe",
+    "date": "2024-06-20T11:25:00",
+    "failureMode": "Power Failure",
+    "logText": "Unexpected voltage fluctuations caused repeated machine shutdowns. Electrical inspection revealed unstable power delivery to the spindle drive.",
+    "resolution": "Tightened electrical connections.",
+    "downtimeMinutes": 44,
+    "costInr": 10000,
+    "partsUsed": [
+      "Power Cable"
+    ]
+  }
+]
