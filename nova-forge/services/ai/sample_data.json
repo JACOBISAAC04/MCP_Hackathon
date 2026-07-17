@@ -1,0 +1,1498 @@
+[
+  {
+    "id": 1,
+    "failure_type": "Bearing Failure",
+    "symptoms_text": "High vibration with a distinct high-frequency rattling pattern; elevated temperature near the bearing housing; RPM may fluctuate slightly under load.",
+    "sensor_ranges": {
+      "temperature_c": [
+        80,
+        105
+      ],
+      "vibration_mm_s": [
+        4.5,
+        8.0
+      ],
+      "pressure_kpa": [
+        95,
+        105
+      ],
+      "rpm": [
+        2800,
+        3200
+      ]
+    },
+    "solution": [
+      "Stop the machine immediately",
+      "Inspect bearing for pitting, spalling, or wear",
+      "Replace bearing",
+      "Lubricate shaft and check alignment",
+      "Verify vibration returns to baseline after replacement"
+    ]
+  },
+  {
+    "id": 2,
+    "failure_type": "Overheating - Cooling System Failure",
+    "symptoms_text": "Sustained high temperature well above rated operating range; vibration, pressure, and RPM remain within normal limits, isolating the issue to thermal management.",
+    "sensor_ranges": {
+      "temperature_c": [
+        88,
+        120
+      ],
+      "vibration_mm_s": [
+        0.5,
+        2.5
+      ],
+      "pressure_kpa": [
+        95,
+        105
+      ],
+      "rpm": [
+        2900,
+        3100
+      ]
+    },
+    "solution": [
+      "Stop machine and allow cooldown",
+      "Inspect coolant flow, fans, and heat exchangers",
+      "Check temperature sensor calibration",
+      "Clean cooling fins and radiators",
+      "Resume operation only after temperature stabilizes"
+    ]
+  },
+  {
+    "id": 3,
+    "failure_type": "Shaft Misalignment",
+    "symptoms_text": "Elevated vibration with a strong 2x running-speed component; moderate temperature rise at couplings; audible knocking under load.",
+    "sensor_ranges": {
+      "temperature_c": [
+        70,
+        90
+      ],
+      "vibration_mm_s": [
+        5.0,
+        9.0
+      ],
+      "pressure_kpa": [
+        95,
+        105
+      ],
+      "rpm": [
+        2700,
+        3300
+      ]
+    },
+    "solution": [
+      "Stop machine",
+      "Perform laser shaft alignment check",
+      "Realign coupling to manufacturer tolerance",
+      "Inspect coupling for wear",
+      "Re-torque mounting bolts to spec"
+    ]
+  },
+  {
+    "id": 4,
+    "failure_type": "Cavitation",
+    "symptoms_text": "Erratic pressure readings with sudden drops; audible crackling or 'gravel' noise; moderate vibration; temperature normal.",
+    "sensor_ranges": {
+      "temperature_c": [
+        60,
+        80
+      ],
+      "vibration_mm_s": [
+        3.0,
+        6.0
+      ],
+      "pressure_kpa": [
+        40,
+        80
+      ],
+      "rpm": [
+        2800,
+        3200
+      ]
+    },
+    "solution": [
+      "Reduce pump speed or throttle flow",
+      "Check suction line for blockages or air ingress",
+      "Verify NPSH (net positive suction head) is adequate",
+      "Inspect impeller for pitting damage",
+      "Repair or replace damaged impeller"
+    ]
+  },
+  {
+    "id": 5,
+    "failure_type": "Electrical Fault - Motor Winding",
+    "symptoms_text": "Rapid, unstable temperature rise at motor housing; RPM fluctuates or drops under load; unusual burning smell reported by operators.",
+    "sensor_ranges": {
+      "temperature_c": [
+        95,
+        140
+      ],
+      "vibration_mm_s": [
+        1.0,
+        3.5
+      ],
+      "pressure_kpa": [
+        95,
+        105
+      ],
+      "rpm": [
+        2000,
+        3000
+      ]
+    },
+    "solution": [
+      "Immediately de-energize the motor",
+      "Perform insulation resistance (megger) test on windings",
+      "Inspect for burnt or discolored windings",
+      "Check for phase imbalance in supply",
+      "Replace or rewind motor if insulation fails test"
+    ]
+  },
+  {
+    "id": 6,
+    "failure_type": "Lubrication Failure",
+    "symptoms_text": "Gradually increasing vibration and temperature over time; metallic grinding sound; no sudden pressure change.",
+    "sensor_ranges": {
+      "temperature_c": [
+        85,
+        110
+      ],
+      "vibration_mm_s": [
+        4.0,
+        7.5
+      ],
+      "pressure_kpa": [
+        95,
+        105
+      ],
+      "rpm": [
+        2800,
+        3200
+      ]
+    },
+    "solution": [
+      "Stop machine before damage worsens",
+      "Check lubricant level and condition",
+      "Replace or top up lubricant with correct grade",
+      "Inspect for contamination (metal particles, water)",
+      "Recheck bearing condition after relubrication"
+    ]
+  },
+  {
+    "id": 7,
+    "failure_type": "Rotor Imbalance",
+    "symptoms_text": "Smooth but elevated vibration at 1x running speed; temperature and pressure largely normal; vibration increases with RPM.",
+    "sensor_ranges": {
+      "temperature_c": [
+        65,
+        85
+      ],
+      "vibration_mm_s": [
+        4.5,
+        8.5
+      ],
+      "pressure_kpa": [
+        95,
+        105
+      ],
+      "rpm": [
+        2500,
+        3500
+      ]
+    },
+    "solution": [
+      "Perform dynamic balancing of rotor",
+      "Inspect for missing balance weights or buildup of debris",
+      "Check for bent shaft",
+      "Verify balance after correction with vibration reading",
+      "Document balance grade achieved"
+    ]
+  },
+  {
+    "id": 8,
+    "failure_type": "Corrosion - Housing/Piping",
+    "symptoms_text": "Slow pressure decline over time consistent with leakage; visible rust or pitting on inspection; temperature and vibration nominal.",
+    "sensor_ranges": {
+      "temperature_c": [
+        60,
+        80
+      ],
+      "vibration_mm_s": [
+        0.5,
+        2.0
+      ],
+      "pressure_kpa": [
+        70,
+        95
+      ],
+      "rpm": [
+        2800,
+        3200
+      ]
+    },
+    "solution": [
+      "Inspect housing and piping for visible corrosion",
+      "Pressure-test system to locate leak",
+      "Replace corroded components",
+      "Apply protective coating",
+      "Review environmental exposure and add moisture control"
+    ]
+  },
+  {
+    "id": 9,
+    "failure_type": "Sensor Drift / Faulty Sensor",
+    "symptoms_text": "Readings that are physically implausible or inconsistent with other correlated sensors (e.g. temperature spikes with no vibration or pressure change).",
+    "sensor_ranges": {
+      "temperature_c": [
+        110,
+        150
+      ],
+      "vibration_mm_s": [
+        0.2,
+        1.0
+      ],
+      "pressure_kpa": [
+        95,
+        105
+      ],
+      "rpm": [
+        2900,
+        3100
+      ]
+    },
+    "solution": [
+      "Cross-check reading against a secondary sensor or manual gauge",
+      "Inspect sensor wiring and connections",
+      "Recalibrate or replace faulty sensor",
+      "Flag data as unreliable until sensor is verified",
+      "Continue monitoring other parameters"
+    ]
+  },
+  {
+    "id": 10,
+    "failure_type": "Belt Slippage",
+    "symptoms_text": "RPM below expected setpoint despite normal motor operation; moderate vibration with a squealing sound; temperature slightly elevated at belt/pulley.",
+    "sensor_ranges": {
+      "temperature_c": [
+        70,
+        90
+      ],
+      "vibration_mm_s": [
+        2.5,
+        5.0
+      ],
+      "pressure_kpa": [
+        95,
+        105
+      ],
+      "rpm": [
+        2200,
+        2700
+      ]
+    },
+    "solution": [
+      "Stop machine",
+      "Inspect belt tension and adjust to spec",
+      "Check belt for wear, glazing, or cracking",
+      "Replace belt if worn",
+      "Verify pulley alignment"
+    ]
+  },
+  {
+    "id": 11,
+    "failure_type": "Gear Tooth Wear",
+    "symptoms_text": "Periodic vibration spikes synced with gear mesh frequency; intermittent whining noise; temperature slowly rising.",
+    "sensor_ranges": {
+      "temperature_c": [
+        75,
+        95
+      ],
+      "vibration_mm_s": [
+        4.0,
+        7.0
+      ],
+      "pressure_kpa": [
+        95,
+        105
+      ],
+      "rpm": [
+        2700,
+        3200
+      ]
+    },
+    "solution": [
+      "Stop machine and inspect gearbox",
+      "Check oil for metal debris (indicates wear)",
+      "Inspect gear teeth for pitting or wear pattern",
+      "Replace worn gears",
+      "Change gearbox oil and filter"
+    ]
+  },
+  {
+    "id": 12,
+    "failure_type": "Blockage in Piping/Filter",
+    "symptoms_text": "Pressure builds above normal upstream of blockage; RPM may drop under increased load; temperature slightly elevated from strain.",
+    "sensor_ranges": {
+      "temperature_c": [
+        75,
+        95
+      ],
+      "vibration_mm_s": [
+        1.0,
+        3.0
+      ],
+      "pressure_kpa": [
+        110,
+        140
+      ],
+      "rpm": [
+        2600,
+        3000
+      ]
+    },
+    "solution": [
+      "Stop flow and depressurize system",
+      "Inspect filters and piping for blockage",
+      "Clear or replace clogged filter/strainer",
+      "Flush the line",
+      "Resume flow gradually and monitor pressure"
+    ]
+  },
+  {
+    "id": 13,
+    "failure_type": "Seal Leak",
+    "symptoms_text": "Gradual pressure loss with visible fluid leakage at seal location; temperature and vibration typically normal unless leak causes dry running.",
+    "sensor_ranges": {
+      "temperature_c": [
+        65,
+        85
+      ],
+      "vibration_mm_s": [
+        0.5,
+        2.5
+      ],
+      "pressure_kpa": [
+        75,
+        95
+      ],
+      "rpm": [
+        2800,
+        3200
+      ]
+    },
+    "solution": [
+      "Stop machine to prevent dry running",
+      "Inspect mechanical seal for wear or damage",
+      "Replace seal and check shaft sleeve condition",
+      "Verify proper seal flush/cooling if applicable",
+      "Pressure-test after reassembly"
+    ]
+  },
+  {
+    "id": 14,
+    "failure_type": "Foundation Looseness",
+    "symptoms_text": "Erratic, non-repeating vibration pattern that varies with load; audible rattling from base; temperature and pressure normal.",
+    "sensor_ranges": {
+      "temperature_c": [
+        65,
+        80
+      ],
+      "vibration_mm_s": [
+        5.0,
+        9.0
+      ],
+      "pressure_kpa": [
+        95,
+        105
+      ],
+      "rpm": [
+        2800,
+        3200
+      ]
+    },
+    "solution": [
+      "Stop machine",
+      "Inspect and re-torque foundation and mounting bolts",
+      "Check for cracked or degraded foundation pads",
+      "Verify anchor bolts are not sheared",
+      "Re-run vibration check after tightening"
+    ]
+  },
+  {
+    "id": 15,
+    "failure_type": "Normal Operation",
+    "symptoms_text": "All readings within expected operating envelope; no abnormal noise or trend.",
+    "sensor_ranges": {
+      "temperature_c": [
+        50,
+        75
+      ],
+      "vibration_mm_s": [
+        0.2,
+        2.0
+      ],
+      "pressure_kpa": [
+        95,
+        105
+      ],
+      "rpm": [
+        2900,
+        3100
+      ]
+    },
+    "solution": [
+      "No action required",
+      "Continue standard monitoring schedule",
+      "Log reading for trend history"
+    ]
+  },
+  {
+    "failure_type": "Gear Tooth Wear",
+    "symptoms_text": "Periodic vibration spikes synced with gear mesh frequency; intermittent whining noise; temperature slowly rising.",
+    "sensor_ranges": {
+      "temperature_c": [
+        77.0,
+        97.0
+      ],
+      "vibration_mm_s": [
+        4.3,
+        7.3
+      ],
+      "pressure_kpa": [
+        96.0,
+        106.0
+      ],
+      "rpm": [
+        2750.0,
+        3250.0
+      ]
+    },
+    "solution": [
+      "Stop machine and inspect gearbox",
+      "Check oil for metal debris (indicates wear)",
+      "Inspect gear teeth for pitting or wear pattern",
+      "Replace worn gears",
+      "Change gearbox oil and filter"
+    ],
+    "id": 16
+  },
+  {
+    "failure_type": "Overheating - Cooling System Failure",
+    "symptoms_text": "Sustained high temperature well above rated operating range; vibration, pressure, and RPM remain within normal limits, isolating the issue to thermal management.",
+    "sensor_ranges": {
+      "temperature_c": [
+        91.2,
+        123.2
+      ],
+      "vibration_mm_s": [
+        0.7,
+        2.7
+      ],
+      "pressure_kpa": [
+        96.0,
+        106.0
+      ],
+      "rpm": [
+        2920.0,
+        3120.0
+      ]
+    },
+    "solution": [
+      "Stop machine and allow cooldown",
+      "Inspect coolant flow, fans, and heat exchangers",
+      "Check temperature sensor calibration",
+      "Clean cooling fins and radiators",
+      "Resume operation only after temperature stabilizes"
+    ],
+    "id": 17
+  },
+  {
+    "failure_type": "Bearing Failure",
+    "symptoms_text": "High vibration with a distinct high-frequency rattling pattern; elevated temperature near the bearing housing; RPM may fluctuate slightly under load.",
+    "sensor_ranges": {
+      "temperature_c": [
+        82.5,
+        107.5
+      ],
+      "vibration_mm_s": [
+        4.9,
+        8.4
+      ],
+      "pressure_kpa": [
+        96.0,
+        106.0
+      ],
+      "rpm": [
+        2840.0,
+        3240.0
+      ]
+    },
+    "solution": [
+      "Stop the machine immediately",
+      "Inspect bearing for pitting, spalling, or wear",
+      "Replace bearing",
+      "Lubricate shaft and check alignment",
+      "Verify vibration returns to baseline after replacement"
+    ],
+    "id": 18
+  },
+  {
+    "failure_type": "Blockage in Piping/Filter",
+    "symptoms_text": "Pressure builds above normal upstream of blockage; RPM may drop under increased load; temperature slightly elevated from strain.",
+    "sensor_ranges": {
+      "temperature_c": [
+        77.0,
+        97.0
+      ],
+      "vibration_mm_s": [
+        1.2,
+        3.2
+      ],
+      "pressure_kpa": [
+        113.0,
+        143.0
+      ],
+      "rpm": [
+        2640.0,
+        3040.0
+      ]
+    },
+    "solution": [
+      "Stop flow and depressurize system",
+      "Inspect filters and piping for blockage",
+      "Clear or replace clogged filter/strainer",
+      "Flush the line",
+      "Resume flow gradually and monitor pressure"
+    ],
+    "id": 19
+  },
+  {
+    "failure_type": "Electrical Fault - Motor Winding",
+    "symptoms_text": "Rapid, unstable temperature rise at motor housing; RPM fluctuates or drops under load; unusual burning smell reported by operators.",
+    "sensor_ranges": {
+      "temperature_c": [
+        99.5,
+        144.5
+      ],
+      "vibration_mm_s": [
+        1.2,
+        3.7
+      ],
+      "pressure_kpa": [
+        96.0,
+        106.0
+      ],
+      "rpm": [
+        2100.0,
+        3100.0
+      ]
+    },
+    "solution": [
+      "Immediately de-energize the motor",
+      "Perform insulation resistance (megger) test on windings",
+      "Inspect for burnt or discolored windings",
+      "Check for phase imbalance in supply",
+      "Replace or rewind motor if insulation fails test"
+    ],
+    "id": 20
+  },
+  {
+    "failure_type": "Cavitation",
+    "symptoms_text": "Erratic pressure readings with sudden drops; audible crackling or 'gravel' noise; moderate vibration; temperature normal.",
+    "sensor_ranges": {
+      "temperature_c": [
+        62.0,
+        82.0
+      ],
+      "vibration_mm_s": [
+        3.3,
+        6.3
+      ],
+      "pressure_kpa": [
+        44.0,
+        84.0
+      ],
+      "rpm": [
+        2840.0,
+        3240.0
+      ]
+    },
+    "solution": [
+      "Reduce pump speed or throttle flow",
+      "Check suction line for blockages or air ingress",
+      "Verify NPSH (net positive suction head) is adequate",
+      "Inspect impeller for pitting damage",
+      "Repair or replace damaged impeller"
+    ],
+    "id": 21
+  },
+  {
+    "failure_type": "Cavitation",
+    "symptoms_text": "Erratic pressure readings with sudden drops; audible crackling or 'gravel' noise; moderate vibration; temperature normal.",
+    "sensor_ranges": {
+      "temperature_c": [
+        62.0,
+        82.0
+      ],
+      "vibration_mm_s": [
+        3.3,
+        6.3
+      ],
+      "pressure_kpa": [
+        44.0,
+        84.0
+      ],
+      "rpm": [
+        2840.0,
+        3240.0
+      ]
+    },
+    "solution": [
+      "Reduce pump speed or throttle flow",
+      "Check suction line for blockages or air ingress",
+      "Verify NPSH (net positive suction head) is adequate",
+      "Inspect impeller for pitting damage",
+      "Repair or replace damaged impeller"
+    ],
+    "id": 22
+  },
+  {
+    "failure_type": "Shaft Misalignment",
+    "symptoms_text": "Elevated vibration with a strong 2x running-speed component; moderate temperature rise at couplings; audible knocking under load.",
+    "sensor_ranges": {
+      "temperature_c": [
+        72.0,
+        92.0
+      ],
+      "vibration_mm_s": [
+        5.4,
+        9.4
+      ],
+      "pressure_kpa": [
+        96.0,
+        106.0
+      ],
+      "rpm": [
+        2760.0,
+        3360.0
+      ]
+    },
+    "solution": [
+      "Stop machine",
+      "Perform laser shaft alignment check",
+      "Realign coupling to manufacturer tolerance",
+      "Inspect coupling for wear",
+      "Re-torque mounting bolts to spec"
+    ],
+    "id": 23
+  },
+  {
+    "failure_type": "Blockage in Piping/Filter",
+    "symptoms_text": "Pressure builds above normal upstream of blockage; RPM may drop under increased load; temperature slightly elevated from strain.",
+    "sensor_ranges": {
+      "temperature_c": [
+        77.0,
+        97.0
+      ],
+      "vibration_mm_s": [
+        1.2,
+        3.2
+      ],
+      "pressure_kpa": [
+        113.0,
+        143.0
+      ],
+      "rpm": [
+        2640.0,
+        3040.0
+      ]
+    },
+    "solution": [
+      "Stop flow and depressurize system",
+      "Inspect filters and piping for blockage",
+      "Clear or replace clogged filter/strainer",
+      "Flush the line",
+      "Resume flow gradually and monitor pressure"
+    ],
+    "id": 24
+  },
+  {
+    "failure_type": "Overheating - Cooling System Failure",
+    "symptoms_text": "Sustained high temperature well above rated operating range; vibration, pressure, and RPM remain within normal limits, isolating the issue to thermal management.",
+    "sensor_ranges": {
+      "temperature_c": [
+        91.2,
+        123.2
+      ],
+      "vibration_mm_s": [
+        0.7,
+        2.7
+      ],
+      "pressure_kpa": [
+        96.0,
+        106.0
+      ],
+      "rpm": [
+        2920.0,
+        3120.0
+      ]
+    },
+    "solution": [
+      "Stop machine and allow cooldown",
+      "Inspect coolant flow, fans, and heat exchangers",
+      "Check temperature sensor calibration",
+      "Clean cooling fins and radiators",
+      "Resume operation only after temperature stabilizes"
+    ],
+    "id": 25
+  },
+  {
+    "failure_type": "Gear Tooth Wear",
+    "symptoms_text": "Periodic vibration spikes synced with gear mesh frequency; intermittent whining noise; temperature slowly rising.",
+    "sensor_ranges": {
+      "temperature_c": [
+        77.0,
+        97.0
+      ],
+      "vibration_mm_s": [
+        4.3,
+        7.3
+      ],
+      "pressure_kpa": [
+        96.0,
+        106.0
+      ],
+      "rpm": [
+        2750.0,
+        3250.0
+      ]
+    },
+    "solution": [
+      "Stop machine and inspect gearbox",
+      "Check oil for metal debris (indicates wear)",
+      "Inspect gear teeth for pitting or wear pattern",
+      "Replace worn gears",
+      "Change gearbox oil and filter"
+    ],
+    "id": 26
+  },
+  {
+    "failure_type": "Blockage in Piping/Filter",
+    "symptoms_text": "Pressure builds above normal upstream of blockage; RPM may drop under increased load; temperature slightly elevated from strain.",
+    "sensor_ranges": {
+      "temperature_c": [
+        77.0,
+        97.0
+      ],
+      "vibration_mm_s": [
+        1.2,
+        3.2
+      ],
+      "pressure_kpa": [
+        113.0,
+        143.0
+      ],
+      "rpm": [
+        2640.0,
+        3040.0
+      ]
+    },
+    "solution": [
+      "Stop flow and depressurize system",
+      "Inspect filters and piping for blockage",
+      "Clear or replace clogged filter/strainer",
+      "Flush the line",
+      "Resume flow gradually and monitor pressure"
+    ],
+    "id": 27
+  },
+  {
+    "failure_type": "Normal Operation",
+    "symptoms_text": "All readings within expected operating envelope; no abnormal noise or trend.",
+    "sensor_ranges": {
+      "temperature_c": [
+        52.5,
+        77.5
+      ],
+      "vibration_mm_s": [
+        0.4,
+        2.2
+      ],
+      "pressure_kpa": [
+        96.0,
+        106.0
+      ],
+      "rpm": [
+        2920.0,
+        3120.0
+      ]
+    },
+    "solution": [
+      "No action required",
+      "Continue standard monitoring schedule",
+      "Log reading for trend history"
+    ],
+    "id": 28
+  },
+  {
+    "failure_type": "Sensor Drift / Faulty Sensor",
+    "symptoms_text": "Readings that are physically implausible or inconsistent with other correlated sensors (e.g. temperature spikes with no vibration or pressure change).",
+    "sensor_ranges": {
+      "temperature_c": [
+        114.0,
+        154.0
+      ],
+      "vibration_mm_s": [
+        0.3,
+        1.1
+      ],
+      "pressure_kpa": [
+        96.0,
+        106.0
+      ],
+      "rpm": [
+        2920.0,
+        3120.0
+      ]
+    },
+    "solution": [
+      "Cross-check reading against a secondary sensor or manual gauge",
+      "Inspect sensor wiring and connections",
+      "Recalibrate or replace faulty sensor",
+      "Flag data as unreliable until sensor is verified",
+      "Continue monitoring other parameters"
+    ],
+    "id": 29
+  },
+  {
+    "failure_type": "Overheating - Cooling System Failure",
+    "symptoms_text": "Sustained high temperature well above rated operating range; vibration, pressure, and RPM remain within normal limits, isolating the issue to thermal management.",
+    "sensor_ranges": {
+      "temperature_c": [
+        91.2,
+        123.2
+      ],
+      "vibration_mm_s": [
+        0.7,
+        2.7
+      ],
+      "pressure_kpa": [
+        96.0,
+        106.0
+      ],
+      "rpm": [
+        2920.0,
+        3120.0
+      ]
+    },
+    "solution": [
+      "Stop machine and allow cooldown",
+      "Inspect coolant flow, fans, and heat exchangers",
+      "Check temperature sensor calibration",
+      "Clean cooling fins and radiators",
+      "Resume operation only after temperature stabilizes"
+    ],
+    "id": 30
+  },
+  {
+    "failure_type": "Belt Slippage",
+    "symptoms_text": "RPM below expected setpoint despite normal motor operation; moderate vibration with a squealing sound; temperature slightly elevated at belt/pulley.",
+    "sensor_ranges": {
+      "temperature_c": [
+        72.0,
+        92.0
+      ],
+      "vibration_mm_s": [
+        2.7,
+        5.2
+      ],
+      "pressure_kpa": [
+        96.0,
+        106.0
+      ],
+      "rpm": [
+        2250.0,
+        2750.0
+      ]
+    },
+    "solution": [
+      "Stop machine",
+      "Inspect belt tension and adjust to spec",
+      "Check belt for wear, glazing, or cracking",
+      "Replace belt if worn",
+      "Verify pulley alignment"
+    ],
+    "id": 31
+  },
+  {
+    "failure_type": "Rotor Imbalance",
+    "symptoms_text": "Smooth but elevated vibration at 1x running speed; temperature and pressure largely normal; vibration increases with RPM.",
+    "sensor_ranges": {
+      "temperature_c": [
+        67.0,
+        87.0
+      ],
+      "vibration_mm_s": [
+        4.9,
+        8.9
+      ],
+      "pressure_kpa": [
+        96.0,
+        106.0
+      ],
+      "rpm": [
+        2600.0,
+        3600.0
+      ]
+    },
+    "solution": [
+      "Perform dynamic balancing of rotor",
+      "Inspect for missing balance weights or buildup of debris",
+      "Check for bent shaft",
+      "Verify balance after correction with vibration reading",
+      "Document balance grade achieved"
+    ],
+    "id": 32
+  },
+  {
+    "failure_type": "Bearing Failure",
+    "symptoms_text": "High vibration with a distinct high-frequency rattling pattern; elevated temperature near the bearing housing; RPM may fluctuate slightly under load.",
+    "sensor_ranges": {
+      "temperature_c": [
+        82.5,
+        107.5
+      ],
+      "vibration_mm_s": [
+        4.9,
+        8.4
+      ],
+      "pressure_kpa": [
+        96.0,
+        106.0
+      ],
+      "rpm": [
+        2840.0,
+        3240.0
+      ]
+    },
+    "solution": [
+      "Stop the machine immediately",
+      "Inspect bearing for pitting, spalling, or wear",
+      "Replace bearing",
+      "Lubricate shaft and check alignment",
+      "Verify vibration returns to baseline after replacement"
+    ],
+    "id": 33
+  },
+  {
+    "failure_type": "Bearing Failure",
+    "symptoms_text": "High vibration with a distinct high-frequency rattling pattern; elevated temperature near the bearing housing; RPM may fluctuate slightly under load.",
+    "sensor_ranges": {
+      "temperature_c": [
+        82.5,
+        107.5
+      ],
+      "vibration_mm_s": [
+        4.9,
+        8.4
+      ],
+      "pressure_kpa": [
+        96.0,
+        106.0
+      ],
+      "rpm": [
+        2840.0,
+        3240.0
+      ]
+    },
+    "solution": [
+      "Stop the machine immediately",
+      "Inspect bearing for pitting, spalling, or wear",
+      "Replace bearing",
+      "Lubricate shaft and check alignment",
+      "Verify vibration returns to baseline after replacement"
+    ],
+    "id": 34
+  },
+  {
+    "failure_type": "Overheating - Cooling System Failure",
+    "symptoms_text": "Sustained high temperature well above rated operating range; vibration, pressure, and RPM remain within normal limits, isolating the issue to thermal management.",
+    "sensor_ranges": {
+      "temperature_c": [
+        91.2,
+        123.2
+      ],
+      "vibration_mm_s": [
+        0.7,
+        2.7
+      ],
+      "pressure_kpa": [
+        96.0,
+        106.0
+      ],
+      "rpm": [
+        2920.0,
+        3120.0
+      ]
+    },
+    "solution": [
+      "Stop machine and allow cooldown",
+      "Inspect coolant flow, fans, and heat exchangers",
+      "Check temperature sensor calibration",
+      "Clean cooling fins and radiators",
+      "Resume operation only after temperature stabilizes"
+    ],
+    "id": 35
+  },
+  {
+    "failure_type": "Cavitation",
+    "symptoms_text": "Erratic pressure readings with sudden drops; audible crackling or 'gravel' noise; moderate vibration; temperature normal.",
+    "sensor_ranges": {
+      "temperature_c": [
+        62.0,
+        82.0
+      ],
+      "vibration_mm_s": [
+        3.3,
+        6.3
+      ],
+      "pressure_kpa": [
+        44.0,
+        84.0
+      ],
+      "rpm": [
+        2840.0,
+        3240.0
+      ]
+    },
+    "solution": [
+      "Reduce pump speed or throttle flow",
+      "Check suction line for blockages or air ingress",
+      "Verify NPSH (net positive suction head) is adequate",
+      "Inspect impeller for pitting damage",
+      "Repair or replace damaged impeller"
+    ],
+    "id": 36
+  },
+  {
+    "failure_type": "Cavitation",
+    "symptoms_text": "Erratic pressure readings with sudden drops; audible crackling or 'gravel' noise; moderate vibration; temperature normal.",
+    "sensor_ranges": {
+      "temperature_c": [
+        62.0,
+        82.0
+      ],
+      "vibration_mm_s": [
+        3.3,
+        6.3
+      ],
+      "pressure_kpa": [
+        44.0,
+        84.0
+      ],
+      "rpm": [
+        2840.0,
+        3240.0
+      ]
+    },
+    "solution": [
+      "Reduce pump speed or throttle flow",
+      "Check suction line for blockages or air ingress",
+      "Verify NPSH (net positive suction head) is adequate",
+      "Inspect impeller for pitting damage",
+      "Repair or replace damaged impeller"
+    ],
+    "id": 37
+  },
+  {
+    "failure_type": "Sensor Drift / Faulty Sensor",
+    "symptoms_text": "Readings that are physically implausible or inconsistent with other correlated sensors (e.g. temperature spikes with no vibration or pressure change).",
+    "sensor_ranges": {
+      "temperature_c": [
+        114.0,
+        154.0
+      ],
+      "vibration_mm_s": [
+        0.3,
+        1.1
+      ],
+      "pressure_kpa": [
+        96.0,
+        106.0
+      ],
+      "rpm": [
+        2920.0,
+        3120.0
+      ]
+    },
+    "solution": [
+      "Cross-check reading against a secondary sensor or manual gauge",
+      "Inspect sensor wiring and connections",
+      "Recalibrate or replace faulty sensor",
+      "Flag data as unreliable until sensor is verified",
+      "Continue monitoring other parameters"
+    ],
+    "id": 38
+  },
+  {
+    "failure_type": "Belt Slippage",
+    "symptoms_text": "RPM below expected setpoint despite normal motor operation; moderate vibration with a squealing sound; temperature slightly elevated at belt/pulley.",
+    "sensor_ranges": {
+      "temperature_c": [
+        72.0,
+        92.0
+      ],
+      "vibration_mm_s": [
+        2.7,
+        5.2
+      ],
+      "pressure_kpa": [
+        96.0,
+        106.0
+      ],
+      "rpm": [
+        2250.0,
+        2750.0
+      ]
+    },
+    "solution": [
+      "Stop machine",
+      "Inspect belt tension and adjust to spec",
+      "Check belt for wear, glazing, or cracking",
+      "Replace belt if worn",
+      "Verify pulley alignment"
+    ],
+    "id": 39
+  },
+  {
+    "failure_type": "Bearing Failure",
+    "symptoms_text": "High vibration with a distinct high-frequency rattling pattern; elevated temperature near the bearing housing; RPM may fluctuate slightly under load.",
+    "sensor_ranges": {
+      "temperature_c": [
+        82.5,
+        107.5
+      ],
+      "vibration_mm_s": [
+        4.9,
+        8.4
+      ],
+      "pressure_kpa": [
+        96.0,
+        106.0
+      ],
+      "rpm": [
+        2840.0,
+        3240.0
+      ]
+    },
+    "solution": [
+      "Stop the machine immediately",
+      "Inspect bearing for pitting, spalling, or wear",
+      "Replace bearing",
+      "Lubricate shaft and check alignment",
+      "Verify vibration returns to baseline after replacement"
+    ],
+    "id": 40
+  },
+  {
+    "failure_type": "Sensor Drift / Faulty Sensor",
+    "symptoms_text": "Readings that are physically implausible or inconsistent with other correlated sensors (e.g. temperature spikes with no vibration or pressure change).",
+    "sensor_ranges": {
+      "temperature_c": [
+        114.0,
+        154.0
+      ],
+      "vibration_mm_s": [
+        0.3,
+        1.1
+      ],
+      "pressure_kpa": [
+        96.0,
+        106.0
+      ],
+      "rpm": [
+        2920.0,
+        3120.0
+      ]
+    },
+    "solution": [
+      "Cross-check reading against a secondary sensor or manual gauge",
+      "Inspect sensor wiring and connections",
+      "Recalibrate or replace faulty sensor",
+      "Flag data as unreliable until sensor is verified",
+      "Continue monitoring other parameters"
+    ],
+    "id": 41
+  },
+  {
+    "failure_type": "Cavitation",
+    "symptoms_text": "Erratic pressure readings with sudden drops; audible crackling or 'gravel' noise; moderate vibration; temperature normal.",
+    "sensor_ranges": {
+      "temperature_c": [
+        62.0,
+        82.0
+      ],
+      "vibration_mm_s": [
+        3.3,
+        6.3
+      ],
+      "pressure_kpa": [
+        44.0,
+        84.0
+      ],
+      "rpm": [
+        2840.0,
+        3240.0
+      ]
+    },
+    "solution": [
+      "Reduce pump speed or throttle flow",
+      "Check suction line for blockages or air ingress",
+      "Verify NPSH (net positive suction head) is adequate",
+      "Inspect impeller for pitting damage",
+      "Repair or replace damaged impeller"
+    ],
+    "id": 42
+  },
+  {
+    "failure_type": "Blockage in Piping/Filter",
+    "symptoms_text": "Pressure builds above normal upstream of blockage; RPM may drop under increased load; temperature slightly elevated from strain.",
+    "sensor_ranges": {
+      "temperature_c": [
+        77.0,
+        97.0
+      ],
+      "vibration_mm_s": [
+        1.2,
+        3.2
+      ],
+      "pressure_kpa": [
+        113.0,
+        143.0
+      ],
+      "rpm": [
+        2640.0,
+        3040.0
+      ]
+    },
+    "solution": [
+      "Stop flow and depressurize system",
+      "Inspect filters and piping for blockage",
+      "Clear or replace clogged filter/strainer",
+      "Flush the line",
+      "Resume flow gradually and monitor pressure"
+    ],
+    "id": 43
+  },
+  {
+    "failure_type": "Gear Tooth Wear",
+    "symptoms_text": "Periodic vibration spikes synced with gear mesh frequency; intermittent whining noise; temperature slowly rising.",
+    "sensor_ranges": {
+      "temperature_c": [
+        77.0,
+        97.0
+      ],
+      "vibration_mm_s": [
+        4.3,
+        7.3
+      ],
+      "pressure_kpa": [
+        96.0,
+        106.0
+      ],
+      "rpm": [
+        2750.0,
+        3250.0
+      ]
+    },
+    "solution": [
+      "Stop machine and inspect gearbox",
+      "Check oil for metal debris (indicates wear)",
+      "Inspect gear teeth for pitting or wear pattern",
+      "Replace worn gears",
+      "Change gearbox oil and filter"
+    ],
+    "id": 44
+  },
+  {
+    "failure_type": "Blockage in Piping/Filter",
+    "symptoms_text": "Pressure builds above normal upstream of blockage; RPM may drop under increased load; temperature slightly elevated from strain.",
+    "sensor_ranges": {
+      "temperature_c": [
+        77.0,
+        97.0
+      ],
+      "vibration_mm_s": [
+        1.2,
+        3.2
+      ],
+      "pressure_kpa": [
+        113.0,
+        143.0
+      ],
+      "rpm": [
+        2640.0,
+        3040.0
+      ]
+    },
+    "solution": [
+      "Stop flow and depressurize system",
+      "Inspect filters and piping for blockage",
+      "Clear or replace clogged filter/strainer",
+      "Flush the line",
+      "Resume flow gradually and monitor pressure"
+    ],
+    "id": 45
+  },
+  {
+    "failure_type": "Sensor Drift / Faulty Sensor",
+    "symptoms_text": "Readings that are physically implausible or inconsistent with other correlated sensors (e.g. temperature spikes with no vibration or pressure change).",
+    "sensor_ranges": {
+      "temperature_c": [
+        114.0,
+        154.0
+      ],
+      "vibration_mm_s": [
+        0.3,
+        1.1
+      ],
+      "pressure_kpa": [
+        96.0,
+        106.0
+      ],
+      "rpm": [
+        2920.0,
+        3120.0
+      ]
+    },
+    "solution": [
+      "Cross-check reading against a secondary sensor or manual gauge",
+      "Inspect sensor wiring and connections",
+      "Recalibrate or replace faulty sensor",
+      "Flag data as unreliable until sensor is verified",
+      "Continue monitoring other parameters"
+    ],
+    "id": 46
+  },
+  {
+    "failure_type": "Rotor Imbalance",
+    "symptoms_text": "Smooth but elevated vibration at 1x running speed; temperature and pressure largely normal; vibration increases with RPM.",
+    "sensor_ranges": {
+      "temperature_c": [
+        67.0,
+        87.0
+      ],
+      "vibration_mm_s": [
+        4.9,
+        8.9
+      ],
+      "pressure_kpa": [
+        96.0,
+        106.0
+      ],
+      "rpm": [
+        2600.0,
+        3600.0
+      ]
+    },
+    "solution": [
+      "Perform dynamic balancing of rotor",
+      "Inspect for missing balance weights or buildup of debris",
+      "Check for bent shaft",
+      "Verify balance after correction with vibration reading",
+      "Document balance grade achieved"
+    ],
+    "id": 47
+  },
+  {
+    "failure_type": "Cavitation",
+    "symptoms_text": "Erratic pressure readings with sudden drops; audible crackling or 'gravel' noise; moderate vibration; temperature normal.",
+    "sensor_ranges": {
+      "temperature_c": [
+        62.0,
+        82.0
+      ],
+      "vibration_mm_s": [
+        3.3,
+        6.3
+      ],
+      "pressure_kpa": [
+        44.0,
+        84.0
+      ],
+      "rpm": [
+        2840.0,
+        3240.0
+      ]
+    },
+    "solution": [
+      "Reduce pump speed or throttle flow",
+      "Check suction line for blockages or air ingress",
+      "Verify NPSH (net positive suction head) is adequate",
+      "Inspect impeller for pitting damage",
+      "Repair or replace damaged impeller"
+    ],
+    "id": 48
+  },
+  {
+    "failure_type": "Corrosion - Housing/Piping",
+    "symptoms_text": "Slow pressure decline over time consistent with leakage; visible rust or pitting on inspection; temperature and vibration nominal.",
+    "sensor_ranges": {
+      "temperature_c": [
+        62.0,
+        82.0
+      ],
+      "vibration_mm_s": [
+        0.7,
+        2.2
+      ],
+      "pressure_kpa": [
+        72.5,
+        97.5
+      ],
+      "rpm": [
+        2840.0,
+        3240.0
+      ]
+    },
+    "solution": [
+      "Inspect housing and piping for visible corrosion",
+      "Pressure-test system to locate leak",
+      "Replace corroded components",
+      "Apply protective coating",
+      "Review environmental exposure and add moisture control"
+    ],
+    "id": 49
+  },
+  {
+    "failure_type": "Belt Slippage",
+    "symptoms_text": "RPM below expected setpoint despite normal motor operation; moderate vibration with a squealing sound; temperature slightly elevated at belt/pulley.",
+    "sensor_ranges": {
+      "temperature_c": [
+        72.0,
+        92.0
+      ],
+      "vibration_mm_s": [
+        2.7,
+        5.2
+      ],
+      "pressure_kpa": [
+        96.0,
+        106.0
+      ],
+      "rpm": [
+        2250.0,
+        2750.0
+      ]
+    },
+    "solution": [
+      "Stop machine",
+      "Inspect belt tension and adjust to spec",
+      "Check belt for wear, glazing, or cracking",
+      "Replace belt if worn",
+      "Verify pulley alignment"
+    ],
+    "id": 50
+  }
+]
